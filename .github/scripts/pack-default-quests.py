@@ -3,19 +3,168 @@ import argparse
 import base64
 import gzip
 import json
+import math
 import struct
 import tempfile
 from pathlib import Path
+
+INT_RANGES = {
+    1: (-128, 127),
+    2: (-32768, 32767),
+    3: (-(2**31), 2**31 - 1),
+    4: (-(2**63), 2**63 - 1),
+}
+
+
+def reject_duplicate_json_keys(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON member {key!r}")
+        result[key] = value
+    return result
+
+
+def parse_byte_suffix(key):
+    if ":" in key:
+        prefix, suffix = key.rsplit(":", 1)
+        try:
+            tag_id = int(suffix)
+            if -128 <= tag_id <= 127:
+                return prefix, tag_id
+        except ValueError:
+            pass
+    return key, 0
+
+
+def fallback_tag_id(value):
+    if isinstance(value, bool):
+        return 1
+    if type(value) is int:
+        return 4
+    if type(value) is float:
+        return 6
+    if isinstance(value, str):
+        return 8
+    if isinstance(value, list):
+        return 9
+    if isinstance(value, dict):
+        return 10
+    raise ValueError(f"unexpected JSON value {value!r}")
+
+
+def validate_int(value, tag_id, path):
+    if isinstance(value, bool):
+        raise ValueError(f"{path}: expected an integer for NBT type {tag_id}, got bool")
+    if type(value) is float:
+        if not math.isfinite(value) or not value.is_integer():
+            raise ValueError(f"{path}: expected an integer for NBT type {tag_id}, got {value!r}")
+        value = int(value)
+    elif type(value) is not int:
+        raise ValueError(f"{path}: expected an integer for NBT type {tag_id}, got {type(value).__name__}")
+    low, high = INT_RANGES[tag_id]
+    if not (low <= value <= high):
+        raise ValueError(f"{path}: value {value} is outside the range of NBT type {tag_id}")
+
+
+def validate_float(value, tag_id, path):
+    if isinstance(value, bool) or type(value) not in (int, float):
+        raise ValueError(f"{path}: expected a number for NBT type {tag_id}, got {type(value).__name__}")
+    number = float(value)
+    if not math.isfinite(number):
+        raise ValueError(f"{path}: expected a finite number for NBT type {tag_id}")
+    if tag_id == 5:
+        try:
+            if not math.isfinite(struct.unpack(">f", struct.pack(">f", number))[0]):
+                raise ValueError(f"{path}: value {value} overflows 32-bit float")
+        except OverflowError as error:
+            raise ValueError(f"{path}: value {value} overflows 32-bit float") from error
+
+
+def validate_element(value, declared_id, path):
+    if value is None:
+        raise ValueError(f"{path}: unexpected null value")
+    tag_id = fallback_tag_id(value) if declared_id <= 0 else declared_id
+    if tag_id == 1 and (declared_id <= 0 or isinstance(value, bool)):
+        if not isinstance(value, bool):
+            raise ValueError(f"{path}: expected a boolean for NBT type 1")
+        return 1
+    if tag_id in INT_RANGES:
+        validate_int(value, tag_id, path)
+        return tag_id
+    if tag_id in (5, 6):
+        validate_float(value, tag_id, path)
+        return tag_id
+    if tag_id == 8:
+        if not isinstance(value, str):
+            raise ValueError(f"{path}: expected a string for NBT type 8, got {type(value).__name__}")
+        return 8
+    if tag_id == 10:
+        if not isinstance(value, dict):
+            raise ValueError(f"{path}: expected an object for NBT type 10, got {type(value).__name__}")
+        validate_compound(value, path)
+        return 10
+    if tag_id == 7:
+        if not isinstance(value, list):
+            raise ValueError(f"{path}: expected a byte array for NBT type 7, got {type(value).__name__}")
+        for index, item in enumerate(value):
+            validate_element(item, 1, f"{path}[{index}]")
+        return 7
+    if tag_id == 11:
+        if not isinstance(value, list):
+            raise ValueError(f"{path}: expected an int array for NBT type 11, got {type(value).__name__}")
+        for index, item in enumerate(value):
+            validate_element(item, 3, f"{path}[{index}]")
+        return 11
+    if tag_id == 9:
+        element_type = None
+        if isinstance(value, list):
+            for index, item in enumerate(value):
+                resolved = validate_element(item, 0, f"{path}[{index}]")
+                if element_type is None:
+                    element_type = resolved
+                elif element_type != resolved:
+                    raise ValueError(f"{path}[{index}]: mixed NBT list element types ({element_type} vs {resolved})")
+        elif isinstance(value, dict):
+            for key, item in value.items():
+                _, item_id = parse_byte_suffix(key)
+                resolved = validate_element(item, item_id, f"{path}[{key}]")
+                if element_type is None:
+                    element_type = resolved
+                elif element_type != resolved:
+                    raise ValueError(f"{path}[{key}]: mixed NBT list element types ({element_type} vs {resolved})")
+        else:
+            raise ValueError(f"{path}: expected a list for NBT type 9, got {type(value).__name__}")
+        return 9
+    raise ValueError(f"{path}: unknown NBT type {tag_id}")
+
+
+def validate_compound(compound, path):
+    seen = set()
+    for key, value in compound.items():
+        nbt_key, tag_id = parse_byte_suffix(key)
+        if nbt_key in seen:
+            raise ValueError(f"{path}.{key}: duplicate NBT key {nbt_key!r}")
+        seen.add(nbt_key)
+        validate_element(value, tag_id, f"{path}.{key}")
 
 
 def read_compound(path):
     text = path.read_text(encoding="utf-8").strip()
     try:
-        compound = json.loads(text, parse_constant=reject_nonfinite)
+        compound = json.loads(
+            text,
+            parse_constant=reject_nonfinite,
+            object_pairs_hook=reject_duplicate_json_keys,
+        )
     except ValueError as error:
         raise ValueError(f"{path}: invalid JSON: {error}") from error
     if not isinstance(compound, dict):
         raise ValueError(f"{path}: expected a JSON object")
+    try:
+        validate_compound(compound, "$")
+    except ValueError as error:
+        raise ValueError(f"{path}: {error}") from error
     return text, compound
 
 
