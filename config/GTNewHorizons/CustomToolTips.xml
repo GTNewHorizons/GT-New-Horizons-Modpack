@@ -133,9 +133,6 @@
 	<ToolTip ItemName="IC2:obscurator" ToolTip="customtooltip.recharge_tier_machine" FormatArgs="§6MV" NBT="" MetaStart="1" MetaEnd="27"/>
 	<ToolTip ItemName="IC2:itemArmorAdvBatpack" ToolTip="customtooltip.recharge_tier_machine" FormatArgs="§6MV" NBT="" MetaStart="1" MetaEnd="27"/>
 	<ToolTip ItemName="IC2:itemArmorEnergypack" ToolTip="customtooltip.recharge_tier_machine" FormatArgs="§eHV" NBT="" MetaStart="1" MetaEnd="27"/>
-	<ToolTip ItemName="IC2:itemBatRE" ToolTip="customtooltip.battery_tier" FormatArgs="§7LV" NBT="" MetaStart="1" MetaEnd="27"/>
-	<ToolTip ItemName="IC2:itemBatREDischarged" ToolTip="customtooltip.battery_tier" FormatArgs="§7LV" NBT=""/>
-	<ToolTip ItemName="IC2:itemAdvBat" ToolTip="customtooltip.battery_tier" FormatArgs="§6MV" NBT="" MetaStart="1" MetaEnd="26"/>
 	<ToolTip ItemName="IC2:itemBatChargeRE" ToolTip="customtooltip.recharge_tier_machine" FormatArgs="§7LV" NBT="" MetaStart="1" MetaEnd="26"/>
 	<ToolTip ItemName="IC2:itemBatChargeAdv" ToolTip="customtooltip.recharge_tier_machine" FormatArgs="§6MV" NBT="" MetaStart="1" MetaEnd="26"/>
 	<ToolTip ItemName="IC2:itemBatChargeCrystal" ToolTip="customtooltip.recharge_tier_machine" FormatArgs="§eHV" NBT="" MetaStart="1" MetaEnd="26"/>
