@@ -395,7 +395,7 @@
         <Loot Identifier="93684d12-830b-4c28-9618-1439da7fa163" ItemName="IC2:itemPartIndustrialDiamond" Amount="1" NBTTag="" Chance="65" LimitedDropCount="0" RandomAmount="false"/>
         <Loot Identifier="bc0d5690-dccc-4cc4-8b01-372a25a81623" ItemName="TConstruct:materials:6" Amount="1" NBTTag="" Chance="20" LimitedDropCount="4" RandomAmount="false"/>
         <Loot Identifier="3fb28ad4-e8e2-41b9-b250-4e523adc5437" ItemName="TConstruct:materials:26" Amount="1" NBTTag="" Chance="20" LimitedDropCount="4" RandomAmount="false"/>
-        <Loot Identifier="2aaee74b-2647-468c-9e38-c7729eceecd7" ItemName="IC2:blockITNT" Amount="16" NBTTag="" Chance="65" LimitedDropCount="0" RandomAmount="false"/>
+        <Loot Identifier="2aaee74b-2647-468c-9e38-c7729eceecd7" ItemName="gregtech:gt.blockreinforced:14" Amount="16" NBTTag="" Chance="65" LimitedDropCount="0" RandomAmount="false"/>
         <Loot Identifier="f44dac67-46a9-4013-a1b3-75c7789c52de" ItemName="TConstruct:creativeModifier" Amount="1" NBTTag="" Chance="60" LimitedDropCount="2" RandomAmount="false"/>
         <Loot Identifier="bfbb359d-5dd7-4cf2-9eab-0554c453aa32" ItemName="gregtech:gt.metaitem.01:32710" Amount="4" NBTTag="" Chance="65" LimitedDropCount="0" RandomAmount="false"/>
         <Loot Identifier="dc50b412-13ce-49fe-bd0a-fadcd4ea1948" ItemName="IronChest:steelGoldUpgrade" Amount="1" NBTTag="" Chance="20" LimitedDropCount="0" RandomAmount="false"/>
@@ -506,7 +506,7 @@
         <Loot Identifier="fad53944-cd70-442c-8c73-9af5fa2d2be4" ItemName="ml:BlueSteel:ingot" Amount="16" NBTTag="" Chance="55" LimitedDropCount="0" RandomAmount="true"/>
         <Loot Identifier="db503c63-5929-4d24-b163-d7872f1c0642" ItemName="cropsnh:materialLeaf:0" Amount="16" NBTTag="" Chance="100" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
         <Loot Identifier="db503c63-5929-4d24-b163-d7872f1c0642" ItemName="cropsnh:materialLeaf:28" Amount="16" NBTTag="" Chance="100" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
-        <Loot Identifier="9401c0bb-0e0c-4c3d-b32c-751c7013f611" ItemName="IC2:blockITNT" Amount="32" NBTTag="" Chance="55" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
+        <Loot Identifier="9401c0bb-0e0c-4c3d-b32c-751c7013f611" ItemName="gregtech:gt.blockreinforced:14" Amount="32" NBTTag="" Chance="55" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
         <Loot Identifier="4f00f56e-429a-4f4b-bfab-e9e021992d08" ItemName="ml:NitricAcid:cell" Amount="16" NBTTag="" Chance="45" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
         <Loot Identifier="081d85d8-c5f3-40ee-a658-d28115172285" ItemName="ml:Polytetrafluoroethylene:ingot" Amount="32" NBTTag="" Chance="35" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
         <Loot Identifier="dfa71a84-6a04-432a-8fd3-dd851ab526ea" ItemName="gregtech:gt.metaitem.01:32462" Amount="2" NBTTag="" Chance="10" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
