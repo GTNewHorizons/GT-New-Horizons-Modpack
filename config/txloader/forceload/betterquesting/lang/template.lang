@@ -433,7 +433,7 @@ betterquesting.quest.McmojGJJS3m8fS6c4olJmQ.desc=Finally, a use for all of these
 
 # Quest: Automated Coke Oven
 betterquesting.quest.XABK1llCToa6KKcF5Z69GA.name=§a§lAutomated Coke Oven
-betterquesting.quest.XABK1llCToa6KKcF5Z69GA.desc=Now that you're able to create bronze pipes, you can finally create the Coke Oven Hatch! This hatch allows you to finally automate the Coke Oven.%n%nEach hatch can be switched between: Item Input, Item Output, & Fluid Output by right-clicking it with a screwdriver. From there, you can use pipes to transport the items or fluid to wherever it needs to go.%n%nMake two using the bronze pipes you just crafted and you can have a third for free. %n%n[note]This hatch will auto-output.[/note]
+betterquesting.quest.XABK1llCToa6KKcF5Z69GA.desc=Now that you're able to create bronze pipes, you can finally create the Coke Oven Hatch! This hatch allows you to finally automate the Coke Oven.%n%nRight-click a hatch with a screwdriver to cycle between Item Input, Item Output, and Fluid Output.%n%nFeed items into the front of an Item Input hatch. To collect items automatically, face an Item Output hatch downward and place a hopper directly below it. A Fluid Output hatch automatically pushes creosote into a fluid pipe connected to its front.%n%nMake two using the bronze pipes you just crafted and you can have a third for free.%n%n[warn]Drain any fluid from the hatch before changing modes. Switching modes voids stored fluid.[/warn]
 
 # Quest: The power of prospecting!
 betterquesting.quest.bMKIeFhNQluRks9YzpqEGQ.name=§a§lThe power of prospecting!
