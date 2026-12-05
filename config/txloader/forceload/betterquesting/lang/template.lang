@@ -433,7 +433,7 @@ betterquesting.quest.McmojGJJS3m8fS6c4olJmQ.desc=Finally, a use for all of these
 
 # Quest: Automated Coke Oven
 betterquesting.quest.XABK1llCToa6KKcF5Z69GA.name=§a§lAutomated Coke Oven
-betterquesting.quest.XABK1llCToa6KKcF5Z69GA.desc=Now that you're able to create bronze pipes, you can finally create the Coke Oven Hatch! This hatch allows you to finally automate the Coke Oven.%n%nEach hatch can be switched between: Item Input, Item Output, & Fluid Output by right-clicking it with a screwdriver. From there, you can use pipes to transport the items or fluid to wherever it needs to go.%n%nMake two using the bronze pipes you just crafted and you can have a third for free. %n%n[note]This hatch will auto-output.[/note]
+betterquesting.quest.XABK1llCToa6KKcF5Z69GA.desc=Now that you're able to create bronze pipes, you can finally create the Coke Oven Hatch! This hatch allows you to finally automate the Coke Oven.%n%nRight-click a hatch with a screwdriver to cycle between Item Input, Item Output, and Fluid Output.%n%nFeed items into the front of an Item Input hatch. To collect items automatically, face an Item Output hatch downward and place a hopper directly below it. A Fluid Output hatch automatically pushes creosote into a fluid pipe connected to its front.%n%nMake two using the bronze pipes you just crafted and you can have a third for free.%n%n[warn]Drain any fluid from the hatch before changing modes. Switching modes voids stored fluid.[/warn]
 
 # Quest: The power of prospecting!
 betterquesting.quest.bMKIeFhNQluRks9YzpqEGQ.name=§a§lThe power of prospecting!
@@ -3837,7 +3837,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMsw.desc=Thanks to your help I have mana
 
 # Quest: Prismarine Recycling Pt. 2
 betterquesting.quest.AQMaWAiIRo6vNTAxqopS_Q.name=§b§lPrismarine Recycling Pt. 2
-betterquesting.quest.AQMaWAiIRo6vNTAxqopS_Q.desc=You'll notice after processing your first Prismarine Precipitates you are left with a second §2Contaminated Prismarine Solution§r. You can also recycle this for added §3Prismarine Solution§o§r and §3Prismarine-Rich Nitrobenzene Solution§r. Again, technically optional, but highly recommended.%n%n[warn]If you didn't setup the recycling for the Contaminated Hydrogen Peroxide then you'll want to now since this recycling actively produces it.[/warn]
+betterquesting.quest.AQMaWAiIRo6vNTAxqopS_Q.desc=You'll notice after processing your first Prismarine Precipitates you are left with a second §2Contaminated Prismarine Solution§r. You can also recycle this for added §3Prismarine Solution§o§r and §3Prismarine-Rich Nitrobenzene Solution§r. Again, technically optional, but highly recommended.%n%n[warn]If you didn't set up the recycling for the Contaminated Hydrogen Peroxide then you'll want to now since this recycling actively produces it.[/warn]
 
 # Quest: Prismarine Solution
 betterquesting.quest.J9eklidSTbyHgMgImYT3-g.name=§b§lPrismarine Solution
@@ -4960,7 +4960,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACfA.desc=Baking your dough in a Furnace 
 
 # Quest: Do'h!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACfQ.name=Do'h!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACfQ.desc=Water and flour makes a dough or two... Dough can be used in many different food recipes from Pam's HarvestCraft.%n%nDon't use the terrible NEI recipe, instead drop a stack of flour into a cauldron full of water. Celiacs beware!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACfQ.desc=Water and flour make a dough or two... Dough can be used in many different food recipes from Pam's HarvestCraft.%n%nDon't use the terrible NEI recipe, instead drop a stack of flour into a cauldron full of water. Celiacs beware!
 
 # Quest: Tasty Toast
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACfg.name=Tasty Toast
@@ -5048,7 +5048,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFBA.desc=Giant wasps can be found in the
 
 # Quest: Really OP Food
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyw.name=Really OP Food
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyw.desc=You've heard about Dezil's Marshmallow, a really OP food which can be found from time to time in chests. What about I show you a way to cook this stuff yourself?%n%nAfter you've mastered the flowing spirit in the dream dimension (witchery), put a bit of flour, sugar, salis mundus and draconium dust in your IV Mixer.%nThe recipe starts when you give flowing spirit to it and gives you malformed slush, a very stinky and disgusting piece of...something.%n%nBe careful, you'll get blindness II when holding it in your hand.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyw.desc=You've heard about Dezil's Marshmallow, a really OP food which can be found from time to time in chests. How about I show you a way to cook this stuff yourself?%n%nAfter you've mastered the flowing spirit in the dream dimension (witchery), put a bit of flour, sugar, salis mundus and draconium dust in your IV Mixer.%nThe recipe starts when you give flowing spirit to it and gives you malformed slush, a very stinky and disgusting piece of...something.%n%nBe careful, you'll get blindness II when holding it in your hand.
 
 # Quest: Uncooked Slush
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFzA.name=Uncooked Slush
@@ -5080,7 +5080,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHQQ.desc=Do you like pies? I sure do! Th
 
 # Quest: Pumpkin Pie
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJhw.name=Pumpkin Pie
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJhw.desc=Pumpkin Pie is a traditional US dessert that is particularly popular for Halloween, Thanksgiving, and Christmas.%n%n1,5 Food Bars for just two Pumpkins and a three sugar. Bon Appétit.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJhw.desc=Pumpkin Pie is a traditional US dessert that is particularly popular for Halloween, Thanksgiving, and Christmas.%n%n1,5 Food Bars for just two Pumpkins and three sugar. Bon Appétit.
 
 # Quest: Barley Time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKpQ.name=Barley Time
@@ -6668,11 +6668,11 @@ betterquesting.quest.MbFXZcovQ1GRxQCeS2PUuw.desc=The portable equivalent of the 
 
 # Quest: Manipulator Upgrades
 betterquesting.quest.NKKa001sQ9qXBPAUEV4Vrg.name=§8§lManipulator Upgrades
-betterquesting.quest.NKKa001sQ9qXBPAUEV4Vrg.desc=Now that you have a Matter Manipulator... why not make it better?%n%nThese upgrades will give huge quality of life improvements when using should you choose to craft them. %n%n[note]Pay attention to the applicable tier of MM before you do so![/note]
+betterquesting.quest.NKKa001sQ9qXBPAUEV4Vrg.desc=Now that you have a Matter Manipulator... why not make it better?%n%nThese optional upgrades provide handy quality-of-life improvements should you choose to craft them. %n%n[note]Pay attention to the applicable tier of MM before you do so![/note]
 
 # Quest: Obsidian Chest
 betterquesting.quest.QMlw6Z67T5-y_qflA7On2Q.name=§8Obsidian Chest
-betterquesting.quest.QMlw6Z67T5-y_qflA7On2Q.desc=Combining diamond chest with obsidian allowed you to create a chest that is blast proof!%n%n[note]Just as with the previous chests you can also upgrade with a fitting upgrade item.[/note]
+betterquesting.quest.QMlw6Z67T5-y_qflA7On2Q.desc=Combining a diamond chest with obsidian allowed you to create a chest that is blast proof!%n%n[note]Just as with the previous chests you can also upgrade with a fitting upgrade item.[/note]
 
 # Quest: Iron Shulker Box
 betterquesting.quest.StA9TvxxSi2n2c7wQdCAFA.name=§2§lIron Shulker Box
@@ -6791,8 +6791,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACRg.desc=The smallest farm you can build
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACRw.name=Farm Logic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACRw.desc=This chip allows you to select the farm type (when combined with the right electron tubes), and not use the default of growing trees. Unless that's what you want, in which case you don't need it.%n%nFor each circuit tier, you can configure 1/4 more of your farm.
 
-# Quest: Changing Your Foresty Circuit Configuration
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.name=Changing Your Foresty Circuit Configuration
+# Quest: Changing Your Forestry Circuit Configuration
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.name=Changing Your Forestry Circuit Configuration
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.desc=The (forestry) soldering iron is a tool used for attaching electron tubes to circuit boards in order to manipulate how an electrical engine works or to program multifarms, as well as upgrading the squeezer or centrifuge. Honestly, you'll probably only use it for the multifarm though.%n%nOnce electron tubes have been attached to a circuit board they cannot be removed, only replaced. The circuit board is automatically crafted as soon as the basic recipe requirements are met, so it's best practice to first place your electron tubes and then add the circuit board.%n%nThe soldering iron can also be used to remove the circuit board from electrical engines, multifarms, squeezers and centrifuges by opening the machine's GUI and left-clicking with the soldering iron on the circuit board slot.
 
 # Quest: Heating Coils
@@ -7490,7 +7490,7 @@ betterquesting.quest.rZCrzZ3QTni28BdPZf2-0w.desc=The Draconic Fusion Crafted has
 
 # Quest: One Fluid Tank to Store it All!!
 betterquesting.quest.tQecVBhjRRyfR3sqeNBrtA.name=§6§lOne Fluid Tank to Store it All!!
-betterquesting.quest.tQecVBhjRRyfR3sqeNBrtA.desc=If you ever thought that the standard super tanks or quantum tanks were still too small then the YOTTank is the next option.%n%nThe YOTTank compared to the TFFT might only be able to store one fluid instead of 25 fluids. However it makes up for this downside by not having to share any of the fluid storage space with any other fluids. It also does not require any energy input or maintenance requirements.%n%nIf all you want to do is store a large amount of one fluid type then look no further then the YOTTank. It has a special ME input hatch for ae2 connections while having expandable storage blocks. The tank can be both upgraded with the fluid storage blocks and can be increased in height to hold any more fluid.%n%nSo if you want to store your fluid in style then look no further then the YOTTank.%n%n[note]If you're having issues searching for the fluid storage blocks for the YOTTank in NEI then search for: fluid cell block[/note]
+betterquesting.quest.tQecVBhjRRyfR3sqeNBrtA.desc=If you ever thought that the standard super tanks or quantum tanks were still too small then the YOTTank is the next option.%n%nThe YOTTank compared to the TFFT might only be able to store one fluid instead of 25 fluids. However it makes up for this downside by not having to share any of the fluid storage space with any other fluids. It also does not require any energy input or maintenance requirements.%n%nIf all you want to do is store a large amount of one fluid type then look no further than the YOTTank. It has a special ME input hatch for ae2 connections while having expandable storage blocks. The tank can be both upgraded with the fluid storage blocks and can be increased in height to hold any more fluid.%n%nSo if you want to store your fluid in style then look no further than the YOTTank.%n%n[note]If you're having issues searching for the fluid storage blocks for the YOTTank in NEI then search for: fluid cell block[/note]
 
 # Quest: Tier 4 Manipulating
 betterquesting.quest.tXVcSBqQQnS4tF8VoMqr6Q.name=§6§lTier 4 Manipulating
@@ -8431,37 +8431,9 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFig.desc=...in my dreams. What if instea
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiw.name=Who Cares About a Little Cancer...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiw.desc=...when it means you don't have to strip naked to recharge your nanosuit?%nThe Wireless Charger will keep your armor and tools charged up without having to put them into a battery buffer.%n%nIt will charge armor and tools at the tier and below.%n%nYou didn't want kids anyway...
 
-# Quest: Lapotronic Energy Storage Unit
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHA.name=Lapotronic Energy Storage Unit
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHA.desc=The L.E.S.U. is one of the oldest machines still available in GregTech. Its origins are in Minecraft 1.3.X but has been redone to fit into this modpack. You can add a nearly infinite number of LESU casings to it and you'll have a huge Energy Storage. You might also live inside your Battery.%n%n[note]PS: It sucks, don't make it. Maybe somebody will rework or buff it some day.[/note]
-
 # Quest: Manual Transformer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHg.name=Manual Transformer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHg.desc=Annoyed by building chains of transformers? Don't want an Explosion Risk at your base? Want to use these fancy 64A Hatches and Dynamos from TecTech to convert your power? Make a Manual Dynamo and convert it all!%n%nHatches placed must be touching a Transformer-Winding block, with dynamo hatches being on the top and energy hatches being on the bottom. The height of the Transformer-Winding blocks can be optionally extended up to 8 blocks.%n%n[note]Also needs a muffler, energy hatch, and dynamo. Not guaranteed to work, wishing you all the best though.[/note]
-
-# Quest: L.E.S.U. Upgrade - LV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIQ.name=L.E.S.U. Upgrade - LV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIQ.desc=Adding this many Cells anywhere to your LESU will upgrade it from ULV to LV.
-
-# Quest: L.E.S.U. Upgrade - MV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIg.name=L.E.S.U. Upgrade - MV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIg.desc=Adding an additional amount of Cells will not only cause your storage capacity to rise, but also will enable MV Voltage.
-
-# Quest: L.E.S.U. Upgrade - HV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIw.name=L.E.S.U. Upgrade - HV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIw.desc=The HV Tier upgrade first needs over a Stack of Casings. More Casings, more Energy, more Capacity.
-
-# Quest: L.E.S.U. Upgrade - EV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJA.name=L.E.S.U. Upgrade - EV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJA.desc=Close to 8 Stacks of LESU Casings, this upgrade enables EV Voltage on your LESU. It's easy until now.
-
-# Quest: L.E.S.U. Upgrade - IV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJQ.name=L.E.S.U. Upgrade - IV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJQ.desc=24 Stacks of LESU Casings. These do fit in your Inventory, but crafting them is another problem.%n%n[note]If you don't want to clear out your inventory, just check the box when you have enough.[/note]
-
-# Quest: L.E.S.U. Upgrade - LuV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJg.name=L.E.S.U. Upgrade - LuV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJg.desc=To reach the highest Voltage Tier the LESU can offer, you need to add an additional amount of LESU Casings. 8193 Casings in total (all upgrades below and these additional) enable the LuV Input Voltage.%n%n[note]I mean you could do that, but maybe just check the box once your autocrafting is done.[/note]
 
 # Quest: Transformers, Roll Out!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgg.name=Transformers, Roll Out!
@@ -8775,7 +8747,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMFg.desc=If you've automated Carbon Mono
 
 # Quest: Sourcing Your Wood
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMFw.name=Sourcing Your Wood
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMFw.desc=When it comes to power from wood, your only options so far have been the wood itself and Charcoal. Both of these are low on energy per item, so you will need a lot of wood to have a decent EU/t output. How, then, can you easily get that much? There are two ways: the automated way, and the non-automated way.%n%nThe automated way can be done with one of several machines, but in LV you only have one option: the LV Crop Manager. It can automatically harvest crops in an area around it and, for this situation, the crop you want is one of several Bonsais. You can get them by planting saplings on cropsticks (there is a lot more information about how crops work in the Forestry and Multifarms page), and most types of saplings are equivalent to one another, although not all of them can be planted as crops. The ones that stand out are Spruce, which give a bit more wood than the others, and Oak, which give Apples alongside the usual wood and saplings, possibly useful for some chemistry later.%n%nThe non-automated way can be done earlier, and it only requires two things: an unbreakable Lumber Axe and trees with a lot of wood, like Sacred Oak, Redwood, or Rainforest Oak. This axe will chop down (most of) the trees and award you with stacks and stacks of wood, much faster than the automated way, but with more work. This process might be useful in the beginning, but you will have to automate the wood input at some point.%n%nComplete one of the tasks and get some wood to continue.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMFw.desc=When it comes to power from wood, your only options so far have been the wood itself and Charcoal. Both of these are low on energy per item, so you will need a lot of wood to have a decent EU/t output. How, then, can you easily get that much? There are two ways: the automated way, and the non-automated way.%n%nThe automated way can be done with one of several machines, but in LV you only have one option: the LV Crop Manager. It can automatically harvest crops in an area around it and, for this situation, the crop you want is one of several Bonsais. You can get them by planting saplings on cropsticks (there is a lot more information about how crops work in the Forestry and Multifarms page), and most types of saplings are equivalent to one another, although not all of them can be planted as crops. The ones that stand out are Spruce, which gives a bit more wood than the others, and Oak, which gives Apples alongside the usual wood and saplings, possibly useful for some chemistry later.%n%nThe non-automated way can be done earlier, and it only requires two things: an unbreakable Lumber Axe and trees with a lot of wood, like Sacred Oak, Redwood, or Rainforest Oak. This axe will chop down (most of) the trees and award you with stacks and stacks of wood, much faster than the automated way, but with more work. This process might be useful in the beginning, but you will have to automate the wood input at some point.%n%nComplete one of the tasks and get some wood to continue.
 
 # Quest: Faster Charcoal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMGA.name=Faster Charcoal
@@ -8847,7 +8819,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMKA.desc=This one is not as specialized 
 
 # Quest: Toluene's Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMKQ.name=Toluene's Power
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMKQ.desc=Trinitrotoluene. Shorthand, that's TNT, or one of the most popular types of explosive there is. Not only is it popular, but it's a centerpiece of a special type of GTNH crafting: implosion compressing! There are other types of explosives available, but TNT is the best for this purpose.%n%nThat's all fine and dandy, but unfortunately it is not optional. To get past HV, you will need Titanium, and the most reasonable way to accomplish that is to get it from ores found in the Moon, which will need a rocket made of very compressed plates, courtesy of a few stacks of said TNT. To source it, you will need a lot of Toluene, and from there you can make a choice: make regular TNT, or add Nitric Acid to the mix and come out with Industrial TNT, a more powerful version that can, for the most part, craft more items than the cheaper TNT. Some of the renewable powergen processes can output Ammonia, which makes Nitric Acid much easier to produce, so keep that in mind.%n%nToluene, plus TNT or iTNT is what you need. The rocket will thank you later.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMKQ.desc=Trinitrotoluene. Shorthand, that's TNT, or one of the most popular types of explosive there is. Not only is it popular, but it's a centerpiece of a special type of GTNH crafting: implosion compressing! There are other types of explosives available, but TNT is the best for this purpose.%n%nThat's all fine and dandy, but unfortunately it is not optional. To get past HV, you will need Titanium, and the most reasonable way to accomplish that is to get it from ores found on the Moon, which will need a rocket made of very compressed plates, courtesy of a few stacks of said TNT. To source it, you will need a lot of Toluene, and from there you can make a choice: make regular TNT, or add Nitric Acid to the mix and come out with Industrial TNT, a more powerful version that can, for the most part, craft more items than the cheaper TNT. Some of the renewable powergen processes can output Ammonia, which makes Nitric Acid much easier to produce, so keep that in mind.%n%nToluene, plus TNT or iTNT is what you need. The rocket will thank you later.
 
 # Quest: Further Charcoal Distillation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMKg.name=Further Charcoal Distillation
@@ -8859,7 +8831,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMKw.desc=From Wood Vinegar, one of the u
 
 # Quest: Direct Ethylene
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLA.name=Direct Ethylene
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLA.desc=Wood Gas has a big portion of barely useful outputs, but also some hidden gems. The hardest one to get, arguably, is Ethylene, since it needs automated Sulfuric Acid alongside the Ethanol you're already getting. DTing Wood Gas is the main way to get Ethylene directly, without worrying about the acid, when it comes to renewable power. This make Polyethylene, an important plastic you've already worked with at this point.%n%nThe caveat is, of course, the small amount that you get in this recipe. Whether or not you set this process up is your choice, but it's generally useful, especially if your main Ethanol source is Wood Vinegar.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLA.desc=Wood Gas has a big portion of barely useful outputs, but also some hidden gems. The hardest one to get, arguably, is Ethylene, since it needs automated Sulfuric Acid alongside the Ethanol you're already getting. DTing Wood Gas is the main way to get Ethylene directly, without worrying about the acid, when it comes to renewable power. This makes Polyethylene, an important plastic you've already worked with at this point.%n%nThe caveat is, of course, the small amount that you get in this recipe. Whether or not you set this process up is your choice, but it's generally useful, especially if your main Ethanol source is Wood Vinegar.
 
 # Quest: No Benzene Yet
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMLQ.name=No Benzene Yet
@@ -10237,7 +10209,7 @@ betterquesting.quest.-IWmYEgKSGi0M7rtP59zaw.desc=Same as 1k.
 
 # Quest: AE Tier 2 Fluid Storage
 betterquesting.quest.0J3hYoBeTpe_OnXMU9zRDA.name=AE Tier 2 Fluid Storage
-betterquesting.quest.0J3hYoBeTpe_OnXMU9zRDA.desc=This Processor allows you to craft 256k, 1024k, 4096 and 16384k Fluid Storage Components.%n%nThese Components need to be paired with Advanced Fluid Storage Housings to turn them into Fluid Storage Cells.
+betterquesting.quest.0J3hYoBeTpe_OnXMU9zRDA.desc=This Processor allows you to craft 256k, 1024k, 4096k and 16384k Fluid Storage Components.%n%nThese Components need to be paired with Advanced Fluid Storage Housings to turn them into Fluid Storage Cells.
 
 # Quest: Quantum Entangled Singularities
 betterquesting.quest.0qhnm9tYQfmKHzWPUlb8iw.name=Quantum Entangled Singularities
@@ -11339,7 +11311,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABYg.desc=An enderium bee. It's particula
 
 # Quest: Neutronium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABYw.name=Neutronium
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABYw.desc=You made it all the way to the Neutronium Bee! Wow!%n%nThe Neutronium Combs can not just lighten the burden on your smelting setup, you can also use them to finally make the Advanced Mutatron.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABYw.desc=You made it all the way to the Neutronium Bee! Wow!%n%nNot only do the Neutronium Combs lighten the burden on your smelting setup, you can also use them to finally make the Advanced Mutatron.
 
 # Quest: Arid
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABZA.name=Arid
@@ -11371,7 +11343,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABag.desc=A remarkable bee. If you though
 
 # Quest: Gassy Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABaw.name=Gassy Bees
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABaw.desc=There is whole swarm of gas producing bees. Let's breed just one of them here. Check out NEI to see all the options you can aim for.%n%n[note]The Xenon Bee might be the most useful one. You can use it for Void Miners and potentially smelting time reductions.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABaw.desc=There is a whole swarm of gas producing bees. Let's breed just one of them here. Check out NEI to see all the options you can aim for.%n%n[note]The Xenon Bee might be the most useful one. You can use it for Void Miners and potentially smelting time reductions.[/note]
 
 # Quest: Naga
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbA.name=Naga
@@ -11551,7 +11523,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI9A.desc=A bee to make ashes? What insan
 
 # Quest: Fruity bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaQ.name=Fruity bees
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaQ.desc=Fruity bees will make your Forestry trees ripen their fruit faster. Breed them using a Sweetened and Thriving.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIaQ.desc=Fruity bees will make your Forestry trees ripen their fruit faster. Breed them from Sweetened and Thriving.
 
 # Quest: Sweetened
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIag.name=Sweetened
@@ -11567,7 +11539,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbA.desc=Diligent bees are a core breedi
 
 # Quest: Unweary
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbQ.name=Unweary
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbQ.desc=Unweary bees are key to a couple of breeding lines. Breed them with Diligent and Cultivated.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbQ.desc=Unweary bees are key to a couple of breeding lines. Breed them from Diligent and Cultivated.
 
 # Quest: Growing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIbg.name=Growing
@@ -11907,7 +11879,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxw.desc=The Wither bee will let you gen
 
 # Quest: Withering
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.name=Withering
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.desc=Inflicts Withering all those who come near. Must be bred in the Nether. Chances are going to be low, so now would be the time to look for frames that increase mutation rates. Breed them from Demonic and Spiteful.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.desc=Inflicts Withering on all those who come near. Must be bred in the Nether. Chances are going to be low, so now would be the time to look for frames that increase mutation rates. Breed them from Demonic and Spiteful.
 
 # Quest: Spiteful
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyQ.name=Spiteful
@@ -11963,7 +11935,7 @@ betterquesting.quest.Mrfvj2-bQ4SGkFsdtNzI1A.desc=The Moon bee allows you to obta
 
 # Quest: Salt
 betterquesting.quest.N0ZqNLJfSmaBKTNU7TbIAQ.name=Salt
-betterquesting.quest.N0ZqNLJfSmaBKTNU7TbIAQ.desc=At this point, you may have noticed that these higher-tier metal combs can't be extracted with a centrifuge. Instead, you need to pass them through a chemical reactor with some hydrochloric acid. This will leave you in a pickle. Here you are, trying to reach post-scarcity, and now you're limited by chlorine.%n%nSpeaking of pickles, hydrochloric acid is kind of like a pickle, right? After all, you make both with salt! The salt bee is perfect for this. Well, the apatite bee line can get you some salt and also some phosphorus for phosphoric acid, but you have to start on ash bees first. Meanwhile, you'll likely take care of the salt bee's prerequisites on your way through getting all the major ores.%n%nBreed them from clay and aluminium bees on top of a block of salt.%n%nThey will produce salt combs, borax dust, slag combs, and trace lithium combs. The salt combs will require at least an MV-tier centrifuge, but at least it doesn't require processing with acid in a chemical reactor!%n%n[note]Breeder's Notes:%n%nThere are two challenges with this bee:%n%n1. The 5%% chance of mutation. You may consider trying the escritoire minigame to get a boost to this chance. If so, favor aluminium drones because you're probably on your way to the other bees derived from aluminium ancestry, and they all only have a 5%% chance anyways. They could all use a little boost.%n%n2. The humidity swing between clay and aluminium species. Clay bees want it wet, and both aluminium and salt bees want it completely arid. If you can't manipulate the climate or the tolerances of any of the bees, consider starting by plugging clay drones into a modest princess. This has a good chance to get you a clay princess that prefers a dryer climate. You can then do all your breeding exclusively in an arid biome.[/note]
+betterquesting.quest.N0ZqNLJfSmaBKTNU7TbIAQ.desc=At this point, you may have noticed that these higher-tier metal combs can't be extracted with a centrifuge. Instead, you need to pass them through a chemical reactor with some hydrochloric acid. This will leave you in a pickle. Here you are, trying to reach post-scarcity, and now you're limited by chlorine.%n%nSpeaking of pickles, hydrochloric acid is kind of like a pickle, right? After all, you make both with salt! The salt bee is perfect for this. Well, the apatite bee line can get you some salt and also some phosphorus for phosphoric acid, but you have to start on ash bees first. Meanwhile, you'll likely take care of the salt bee's prerequisites on your way through getting all the major ores.%n%nBreed them from Clay and Aluminium bees on top of a block of salt.%n%nThey will produce salt combs, borax dust, slag combs, and trace lithium combs. The salt combs will require at least an MV-tier centrifuge, but at least it doesn't require processing with acid in a chemical reactor!%n%n[note]Breeder's Notes:%n%nThere are two challenges with this bee:%n%n1. The 5%% chance of mutation. You may consider trying the escritoire minigame to get a boost to this chance. If so, favor aluminium drones because you're probably on your way to the other bees derived from aluminium ancestry, and they all only have a 5%% chance anyways. They could all use a little boost.%n%n2. The humidity swing between clay and aluminium species. Clay bees want it wet, and both aluminium and salt bees want it completely arid. If you can't manipulate the climate or the tolerances of any of the bees, consider starting by plugging clay drones into a modest princess. This has a good chance to get you a clay princess that prefers a dryer climate. You can then do all your breeding exclusively in an arid biome.[/note]
 
 # Quest: Barnarda
 betterquesting.quest.Ni8HtEo3SuGvXHXa7N7uoA.name=Barnarda
@@ -12031,7 +12003,7 @@ betterquesting.quest.mxb6nh1rQDS5d6WWov5ULQ.desc=The Neptune bee allows you to o
 
 # Quest: Essentia
 betterquesting.quest.noSgUClGTO6zMgENR9pwtw.name=Essentia
-betterquesting.quest.noSgUClGTO6zMgENR9pwtw.desc=This bee produces nothing directly but instead sacrifices its lifetime to generate liquid essentia for all your magical needs. To do so, however, it requires an Apimancer's Drainer beneath its housing.%n%nThe speed at which the bee produces essentia is affected by its production speed. You have to right-click the drainer with a filled phial of the desired essentia to lock it to that type.%n%nYou can breed them from chaotic and ordered bees.%n%n§3You can also place up to 9 drainers beneath a single alveary as long as the blocks at the bottom are plain alveary blocks.
+betterquesting.quest.noSgUClGTO6zMgENR9pwtw.desc=This bee produces nothing directly but instead sacrifices its lifetime to generate liquid essentia for all your magical needs. To do so, however, it requires an Apimancer's Drainer beneath its housing.%n%nThe speed at which the bee produces essentia is affected by its production speed. You have to right-click the drainer with a filled phial of the desired essentia to lock it to that type.%n%nYou can breed them from Chaotic and Ordered bees.%n%n§3You can also place up to 9 drainers beneath a single alveary as long as the blocks at the bottom are plain alveary blocks.
 
 # Quest: Mars
 betterquesting.quest.oofRxeE1QBSGyew83metLg.name=Mars

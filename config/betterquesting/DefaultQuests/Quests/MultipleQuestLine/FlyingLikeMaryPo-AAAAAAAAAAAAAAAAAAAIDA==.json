@@ -2,20 +2,12 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-<<<<<<<< Updated upstream:config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/ABetterFluidPipe-AAAAAAAAAAAAAAAAAAAH_g==.json
-      "questIDLow:4": 608
-    },
-    "1:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 610
-========
       "questIDLow:4": 1148,
       "type:1": 1
     },
     "1:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 238
->>>>>>>> Stashed changes:config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/FlyingLikeMaryPo-AAAAAAAAAAAAAAAAAAAIDA==.json
     }
   },
   "properties:10": {
@@ -42,11 +34,7 @@
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-<<<<<<<< Updated upstream:config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/ABetterFluidPipe-AAAAAAAAAAAAAAAAAAAH_g==.json
-      "name:8": "§2§lA Better Fluid Pipe",
-========
       "name:8": "Flying Like....Mary Poppins?",
->>>>>>>> Stashed changes:config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/FlyingLikeMaryPo-AAAAAAAAAAAAAAAAAAAIDA==.json
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -98,43 +86,13 @@
       "ignoreNBT:1": 0,
       "index:3": 0,
       "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 1,
+      "requireOnlyOneItem:1": 0,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-<<<<<<<< Updated upstream:config/betterquesting/DefaultQuests/Quests/Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/ABetterFluidPipe-AAAAAAAAAAAAAAAAAAAH_g==.json
-          "Damage:2": 30725,
-          "OreDict:8": "",
-          "id:8": "gregtech:gt.blockmachines"
-        },
-        "1:10": {
-          "Count:3": 1,
-          "Damage:2": 30726,
-          "OreDict:8": "",
-          "id:8": "gregtech:gt.blockmachines"
-        },
-        "2:10": {
-          "Count:3": 1,
-          "Damage:2": 30727,
-          "OreDict:8": "",
-          "id:8": "gregtech:gt.blockmachines"
-        },
-        "3:10": {
-          "Count:3": 1,
-          "Damage:2": 30728,
-          "OreDict:8": "",
-          "id:8": "gregtech:gt.blockmachines"
-        },
-        "4:10": {
-          "Count:3": 1,
-          "Damage:2": 30729,
-          "OreDict:8": "",
-          "id:8": "gregtech:gt.blockmachines"
-========
           "Damage:2": 0,
           "OreDict:8": "",
           "id:8": "Thaumcraft:HoverHarness"
->>>>>>>> Stashed changes:config/betterquesting/DefaultQuests/Quests/MultipleQuestLine/FlyingLikeMaryPo-AAAAAAAAAAAAAAAAAAAIDA==.json
         }
       },
       "taskID:8": "bq_standard:retrieval"
