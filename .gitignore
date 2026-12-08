@@ -101,7 +101,6 @@ config/angelica-compat.cfg
 config/angelica-modules.cfg
 config/angelica-options.json
 config/AppliedEnergistics2/CustomRecipes.cfg
-config/AppliedEnergistics2/Facades.cfg
 config/AppliedEnergistics2/recipes/generated/*
 config/AppliedEnergistics2/recipes/items.csv
 config/asielib.cfg
