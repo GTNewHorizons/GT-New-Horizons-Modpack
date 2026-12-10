@@ -9945,53 +9945,9 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG4w.desc=Alright, you have your computer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.name=Basic Power Display
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=For this part we will learn how to use our adapter, place it next to, let's say your EBFs battery buffer and connect it to the computer with cables.%nNow let's type in lua while on the computer to open the LUA environment where we can test things without worrying about saving and trying our program.%n%nType in 'component.list()' this will display a table of all of .list from component. What we're looking for is gt_batterybuffer.%nIf you have too many nearby things it may not display and the way to search the entire list of components is too advanced for starters.%n%nSo now assign a variable to it; for example 'a = component.gt_batterybuffer'; now we can call 'a' to see what methods the batteryBuffer has.%nWhat we'll be using in this example is the 'getBatteryCharge' method. So type  'a.getBatteryCharge(1)' this will call the method getBatteryCharge from the first inventory slot on the gt_batterybuffer in component.%n%nSo if we're using a 2x2 battery buffer; we can type something like, 'for i=1, 4 do print(a.getBatteryCharge(i)) end'%nPoof you now see what all the batteries EU values. Now what can we do with this?%n%nTry making a variable called 'batteryCharge = 0', now do 'for i=1, 4 do batteryCharge = batteryCharge + a.getBatteryCharge(i) end'%n%nNow print(batteryCharge) will display the total charge. Here's a program example of this being used.%n%nPlace in your tape drive and type 'install', and follow the prompts to install it into C. Then edit it, test it, figure how it works.%n%nI suppose that's enough for now; congrats! Experiment and learn, and don't forget to check google as much as possible!%nThis questline will be updated again in the future; but I figure this is a good ending point for now.
 
-# Quest: Online Shopping - Tier 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=Online Shopping - Tier 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=Hey, a use for bitcoins!
-
-# Quest: Purchase Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.name=Purchase Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.desc=I'll sell you a Network Card for six Bitcoins.
-
-# Quest: Purchase Tier 1 Wireless Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.name=Purchase Tier 1 Wireless Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.desc=I'll sell you a Tier 1 Wireless Network Card for 12 Bitcoins.
-
-# Quest: Purchase Tier 1 Memory
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.name=Purchase Tier 1 Memory
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.desc=I'll sell you a pair of Tier 1 Memory Chips for four Bitcoins.
-
-# Quest: Purchase Tier 1 Graphics Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.name=Purchase Tier 1 Graphics Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.desc=I'll sell you a Tier 1 Graphics Card for four Bitcoins.
-
-# Quest: Purchase Cables
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.name=Purchase Cables
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.desc=I'll sell you 16 cables for two bitcoins.
-
-# Quest: Purchase Tier 1 Screen
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.name=Purchase Tier 1 Screen
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.desc=I'll sell you a Tier 1 Screen for three Bitcoins.
-
-# Quest: Purchase Tier 1 Hard Drive
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.name=Purchase Tier 1 Hard Drive
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.desc=I'll sell you a Tier 1 Hard Drive for eight Bitcoins.
-
-# Quest: Purchase Floppy Disk
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.name=Purchase Floppy Disk
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.desc=I'll sell you a Floppy Disk for a Bitcoin.
-
-# Quest: Purchase Keyboard
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.name=Purchase Keyboard
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.desc=I'll sell you a Keyboard for two Bitcoins.
-
-# Quest: Purchase Tier 1 Microchip
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.name=Purchase Tier 1 Microchip
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.desc=I'll sell you a Tier 1 Microchip for two Bitcoins.
-
-# Quest: Coin Conversion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.name=Coin Conversion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.desc=Sell 32 of those Dogecoins for a Bitcoin.
+# Quest: Online Shopping?
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=Online Shopping?
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=What do I use all of these bitcoins for??%n%nComplete this quest to unlock OpenComputers trades in the Vending Machine. %n%nPut Bitcoins in the machine input to buy parts, or trade 32 Dogecoins for 1 Bitcoin if you run out.
 
 # Quest: Cable Camouflage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH0A.name=Cable Camouflage
