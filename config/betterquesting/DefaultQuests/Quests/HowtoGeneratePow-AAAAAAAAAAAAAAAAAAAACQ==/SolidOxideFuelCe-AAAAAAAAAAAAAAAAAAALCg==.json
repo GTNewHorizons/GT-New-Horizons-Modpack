@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It\u0027s the same as the previous, but more/better. It takes less time to heat up, but it chews through fuel pretty fast too. It still isn\u0027t as good as an LGT for power produced over time, but it can produce power faster. As long as you use it with the HP Steam Turbine.\n\nIt can produce 1A+ of LuV if you set it up right.",
+      "desc:8": "It\u0027s the same as the previous, but more/better. The Mk-2 produces super heated Steam that can be turned into normal steam using a HP Steam Turbine for even more power.\n\nWhile these can run on the same fuels the Mk-1 the Mk-2 rewards the usage of higher fuel density fuels with an additional fuel effiency boost. The most common choice for this is Nitrobenze\n\nIt can produce 1A+ of LuV if you set it up right with Large Gas Turbines or 18A+ of LuV with 16 SOFC-Mk2 and XL Turbines.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -68,9 +68,9 @@
       "rewards:9": {
         "0:10": {
           "Count:3": 16,
-          "Damage:2": 30686,
+          "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "gregtech:gt.metaitem.01"
+          "id:8": "miscutils:nitrobenzene"
         },
         "1:10": {
           "Count:3": 1,
@@ -117,12 +117,18 @@
           "id:8": "gregtech:gt.blockglass1"
         },
         "2:10": {
-          "Count:3": 29,
+          "Count:3": 12,
           "Damage:2": 0,
           "OreDict:8": "",
           "id:8": "gregtech:gt.blockcasings4"
         },
         "3:10": {
+          "Count:3": 18,
+          "Damage:2": 316,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.sheetmetal"
+        },
+        "4:10": {
           "Count:3": 1,
           "Damage:2": 90,
           "OreDict:8": "",
@@ -142,7 +148,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 13102,
+          "Damage:2": 13108,
           "OreDict:8": "",
           "id:8": "gregtech:gt.blockmachines"
         }
