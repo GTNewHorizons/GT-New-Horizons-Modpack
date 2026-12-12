@@ -113,9 +113,9 @@
         },
         "4:10": {
           "Count:3": 340,
-          "Damage:2": 864,
+          "Damage:2": 8,
           "OreDict:8": "",
-          "id:8": "gregtech:gt.blockmachines"
+          "id:8": "miscutils:gtplusplus.blockspecialcasings.2"
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"
