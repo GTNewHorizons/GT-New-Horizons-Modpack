@@ -1,6 +1,6 @@
 # GT New Horizons Mod Pack
 
-Version 2.9.2 is out 2026-11-25
+Version 2.9.3 is out 2026-12-13
 
 ## What is GT New Horizons?
 
@@ -257,6 +257,8 @@ A resource pack created by MajaProduction that needs Optifine installed, you can
 ## Modlist - NewHorizons
  
 Downloads can be found at https://www.gtnewhorizons.com/downloads/ - do not try to download and install using the links below, this is for reference.
+
+The mod versions below are from the 2.9.2 release.
 
 | Name | Version |
 | --- | --- |
