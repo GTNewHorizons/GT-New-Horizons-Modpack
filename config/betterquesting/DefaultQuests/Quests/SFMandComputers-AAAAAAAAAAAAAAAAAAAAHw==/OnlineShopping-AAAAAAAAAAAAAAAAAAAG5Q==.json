@@ -2,7 +2,7 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 1765
+      "questIDLow:4": 1747
     }
   },
   "properties:10": {
@@ -17,19 +17,19 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "I\u0027ll sell you a Keyboard for two Bitcoins.",
+      "desc:8": "What do I use all of these bitcoins for??\n\nComplete this quest to unlock OpenComputers trades in the Vending Machine. \n\nPut Bitcoins in the machine input to buy parts, or trade 32 Dogecoins for 1 Bitcoin if you run out.",
       "globalShare:1": 1,
       "icon:10": {
-        "Count:3": 1,
+        "Count:3": 16,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "OpenComputers:keyboard"
+        "id:8": "miscutils:itemGenericToken"
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "Purchase Keyboard",
+      "name:8": "Online Shopping?",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -47,7 +47,7 @@
       "particle_count:3": -1,
       "partySingleReward:1": 0,
       "questLogic:8": "AND",
-      "repeatTime:3": 72000,
+      "repeatTime:3": -1,
       "repeat_relative:1": 1,
       "simultaneous:1": 0,
       "snd_complete:8": "random.levelup",
@@ -57,7 +57,7 @@
     }
   },
   "questIDHigh:4": 0,
-  "questIDLow:4": 1775,
+  "questIDLow:4": 1765,
   "rewards:9": {
     "0:10": {
       "ignoreDisabled:1": 0,
@@ -68,29 +68,15 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "OpenComputers:keyboard"
+          "id:8": "miscutils:itemGenericToken"
         }
       }
     }
   },
   "tasks:9": {
     "0:10": {
-      "autoConsume:1": 0,
-      "consume:1": 1,
-      "groupDetect:1": 0,
-      "ignoreNBT:1": 0,
       "index:3": 0,
-      "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
-      "requiredItems:9": {
-        "0:10": {
-          "Count:3": 2,
-          "Damage:2": 0,
-          "OreDict:8": "",
-          "id:8": "miscutils:itemGenericToken"
-        }
-      },
-      "taskID:8": "bq_standard:retrieval"
+      "taskID:8": "bq_standard:checkbox"
     }
   }
 }
