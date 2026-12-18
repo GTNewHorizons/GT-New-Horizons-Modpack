@@ -54,7 +54,7 @@
     <loot item="Thaumcraft:ItemAmuletVis" damage="0" nbt="{aqua:100,terra:100,ignis:300,ordo:200,perditio:200,aer:400}" weight="1" count_min="1" count_max="1"/>
     <loot item="Automagy:baubleEnderDisjunction" damage="1" weight="1" count_min="1" count_max="1"/>
     <loot item="Automagy:phialExtra" damage="0" weight="3" count_min="1" count_max="3"/>
-    <loot item="ExtraUtilities:divisionSigil" damage="0" weight="3" count_min="1" count_max="1"/>
+    <loot item="utilitiesinexcess:inversion_sigil_inactive" damage="0" weight="3" count_min="1" count_max="1"/>
     <loot item="gregtech:gt.metaitem.02" damage="32137" weight="6" count_min="4" count_max="8"/>
     <loot item="gregtech:gt.metaitem.01" damage="32765" weight="10" count_min="1" count_max="1"/>
     <loot item="gregtech:gt.metaitem.01" damage="11335" weight="6" count_min="15" count_max="25"/>
