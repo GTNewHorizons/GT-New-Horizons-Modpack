@@ -27,7 +27,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:filing"
+        "id:8": "utilitiesinexcess:filing_cabinet"
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
@@ -69,7 +69,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:filing"
+          "id:8": "utilitiesinexcess:filing_cabinet"
         },
         "1:10": {
           "Count:3": 1,
@@ -110,7 +110,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:filing"
+          "id:8": "utilitiesinexcess:filing_cabinet"
         }
       },
       "taskID:8": "bq_standard:retrieval"

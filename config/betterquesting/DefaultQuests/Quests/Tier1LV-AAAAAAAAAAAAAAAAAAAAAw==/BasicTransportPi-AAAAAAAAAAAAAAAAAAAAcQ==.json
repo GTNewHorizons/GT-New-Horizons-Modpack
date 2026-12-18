@@ -23,7 +23,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:pipes"
+        "id:8": "utilitiesinexcess:transfer_pipe"
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
@@ -68,7 +68,7 @@
           "Count:3": 4,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:pipes"
+          "id:8": "utilitiesinexcess:transfer_pipe"
         }
       }
     },
@@ -100,7 +100,7 @@
           "Count:3": 8,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:pipes"
+          "id:8": "utilitiesinexcess:transfer_pipe"
         }
       },
       "taskID:8": "bq_standard:retrieval"
