@@ -18,15 +18,12 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:divisionSigil",
-        "tag:10": {
-          "damage:3": 256
-        }
+        "id:8": "utilitiesinexcess:inversion_sigil_inactive"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "Trigger: Division Sigil",
+      "name:8": "Trigger: Inversion Sigil",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -77,10 +74,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:divisionSigil",
-          "tag:10": {
-            "damage:3": 256
-          }
+          "id:8": "utilitiesinexcess:inversion_sigil_inactive"
         }
       },
       "taskID:8": "bq_standard:retrieval"
