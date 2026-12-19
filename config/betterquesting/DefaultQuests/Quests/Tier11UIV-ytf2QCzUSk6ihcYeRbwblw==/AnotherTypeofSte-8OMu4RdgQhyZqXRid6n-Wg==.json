@@ -35,7 +35,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ml:protohalkonite:wireFine"
+        "id:8": "ml:ProtoHalkonite:wireFine"
       },
       "isMain:1": 1,
       "isSilent:1": 0,
@@ -83,7 +83,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:protohalkonitebase:cell"
+          "id:8": "ml:MoltenProtoHalkoniteBase:cell"
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"
@@ -101,7 +101,7 @@
           "Count:3": 64,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:protohalkonite:wireFine"
+          "id:8": "ml:ProtoHalkonite:wireFine"
         }
       },
       "taskID:8": "bq_standard:retrieval"

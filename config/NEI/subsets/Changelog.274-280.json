@@ -6377,7 +6377,7 @@
 {"Damage":"19346S","strId":"gregtech:gt.metaitem.01"}
 {"Damage":"20346S","strId":"gregtech:gt.metaitem.01"}
 {"Damage":"21346S","strId":"gregtech:gt.metaitem.01"}
-{"Damage":"0S","strId":"ml:hotprotohalkonite:screw"}
+{"Damage":"0S","strId":"ml:HotProtoHalkonite:screw"}
 {"Damage":"0S","strId":"ml:FierySteel:screw"}
 {"Damage":"0S","strId":"ml:WoodSealed:screw"}
 ; gt.recipe.chemicalreactor
@@ -8892,7 +8892,7 @@
 {"Damage":"15414S","strId":"gregtech:gt.blockmachines"}
 ; gt.recipe.vacuumfreezer
 {"Damage":"0S","strId":"ml:Mellion:ingot"}
-{"Damage":"0S","strId":"ml:protohalkonite:screw"}
+{"Damage":"0S","strId":"ml:ProtoHalkonite:screw"}
 ; gt.recipe.wiremill
 {"Damage":"0S","strId":"TMechworks:LengthWire"}
 {"Damage":"0S","strId":"ml:Titanium:wireGt01"}
@@ -8951,7 +8951,7 @@
 {"Damage":"0S","strId":"ml:Fluorine:cellGas"}
 ; gtpp.recipe.cryogenicfreezer
 {"Damage":"0S","strId":"ml:Mellion:ingot"}
-{"Damage":"0S","strId":"ml:protohalkonite:screw"}
+{"Damage":"0S","strId":"ml:ProtoHalkonite:screw"}
 ; gtpp.recipe.cyclotron
 {"Damage":"1S","strId":"miscutils:particleIon"}
 ; gtpp.recipe.fluidchemicaleactor

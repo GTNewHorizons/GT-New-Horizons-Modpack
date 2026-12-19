@@ -23,7 +23,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ml:prismaticacid:cell"
+        "id:8": "ml:PrismaticAcid:cell"
       },
       "isMain:1": 1,
       "isSilent:1": 0,
@@ -85,7 +85,7 @@
           "Count:3": 4,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:prismaticgas:cell"
+          "id:8": "ml:PrismaticGas:cell"
         },
         "1:10": {
           "Count:3": 12,
@@ -109,7 +109,7 @@
           "Count:3": 16,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:prismaticacid:cell"
+          "id:8": "ml:PrismaticAcid:cell"
         }
       },
       "taskID:8": "bq_standard:retrieval"

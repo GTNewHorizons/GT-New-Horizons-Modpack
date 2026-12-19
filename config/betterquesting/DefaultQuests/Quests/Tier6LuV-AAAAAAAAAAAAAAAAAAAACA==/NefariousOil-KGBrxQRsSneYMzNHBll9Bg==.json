@@ -28,7 +28,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ml:nefariousoil:cell"
+        "id:8": "ml:NefariousOil:cell"
       },
       "isMain:1": 1,
       "isSilent:1": 0,
@@ -96,7 +96,7 @@
           "Count:3": 16,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:nefariousgas:cell"
+          "id:8": "ml:NefariousGas:cell"
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"
@@ -120,7 +120,7 @@
           "Count:3": 16,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:nefariousgas:cell"
+          "id:8": "ml:NefariousGas:cell"
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"
@@ -138,7 +138,7 @@
           "Count:3": 12,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:nefariousoil:cell"
+          "id:8": "ml:NefariousOil:cell"
         }
       },
       "taskID:8": "bq_standard:retrieval"

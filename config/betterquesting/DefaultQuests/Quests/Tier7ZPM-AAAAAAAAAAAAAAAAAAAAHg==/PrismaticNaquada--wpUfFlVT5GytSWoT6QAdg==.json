@@ -23,7 +23,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ml:prismaticnaquadahcompositeslurry:cell"
+        "id:8": "ml:PrismaticNaquadahCompositeSlurry:cell"
       },
       "isMain:1": 1,
       "isSilent:1": 0,
@@ -85,7 +85,7 @@
           "Count:3": 4,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:prismaticnaquadah:cellMolten"
+          "id:8": "ml:PrismaticNaquadah:cellMolten"
         },
         "1:10": {
           "Count:3": 4,
@@ -115,7 +115,7 @@
           "Count:3": 4,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:prismaticnaquadah:cellMolten"
+          "id:8": "ml:PrismaticNaquadah:cellMolten"
         },
         "1:10": {
           "Count:3": 4,
@@ -145,7 +145,7 @@
           "Count:3": 2,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:prismaticnaquadahcompositeslurry:cell"
+          "id:8": "ml:PrismaticNaquadahCompositeSlurry:cell"
         }
       },
       "taskID:8": "bq_standard:retrieval"

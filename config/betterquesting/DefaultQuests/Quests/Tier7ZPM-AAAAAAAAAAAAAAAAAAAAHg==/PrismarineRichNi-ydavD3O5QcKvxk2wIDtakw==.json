@@ -23,7 +23,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ml:prismarinerichnitrobenzenesolution:cell"
+        "id:8": "ml:PrismarineRichNitrobenzeneSolution:cell"
       },
       "isMain:1": 1,
       "isSilent:1": 0,
@@ -85,7 +85,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:prismarinesolution:cell"
+          "id:8": "ml:PrismarineSolution:cell"
         },
         "1:10": {
           "Count:3": 2,
@@ -109,13 +109,13 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:prismarinecontaminatedhydrogenperoxide:cell"
+          "id:8": "ml:PrismarineContaminatedHydrogenPeroxide:cell"
         },
         "1:10": {
           "Count:3": 2,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:prismarinerichnitrobenzenesolution:cell"
+          "id:8": "ml:PrismarineRichNitrobenzeneSolution:cell"
         }
       },
       "taskID:8": "bq_standard:retrieval"

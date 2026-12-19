@@ -98,7 +98,7 @@
           "Count:3": 100,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:nethersemifluid:cell"
+          "id:8": "ml:NetherSemiFluid:cell"
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"
@@ -122,7 +122,7 @@
           "Count:3": 8,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:nefariousgas:cell"
+          "id:8": "ml:NefariousGas:cell"
         }
       },
       "taskID:8": "bq_standard:retrieval"
