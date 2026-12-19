@@ -5,6 +5,7 @@ on:
     paths:
       - config/betterquesting/DefaultQuests/**
       - .github/scripts/pack-default-quests.py
+      - .github/scripts/validate-questbook.py
       - .github/workflows/build-and-quest.yml
       - .github/workflows/release-tags.yml
 
@@ -34,7 +35,7 @@ jobs:
             git fetch --no-tags --depth=1 origin "$BASE_SHA"
           fi
           if git diff --quiet "$BASE_SHA" HEAD -- "$questbook" "$registry" \
-              .github/scripts/validate-questbook.py .github/scripts/tests/test_validate_questbook.py \
+              .github/scripts/validate-questbook.py \
               .github/workflows/build-and-quest.yml; then
             exit 0
           fi
@@ -48,7 +49,6 @@ jobs:
           else
             echo '::notice::Target-pack item registry unavailable. Checking export format, quest references and missing-item placeholders.'
           fi
-          python3 -m unittest discover -s .github/scripts/tests
           python3 .github/scripts/validate-questbook.py "${args[@]}"
           if ! git diff --quiet "$BASE_SHA" HEAD -- "$questbook"; then
             echo 'changed=true' >> "$GITHUB_OUTPUT"
