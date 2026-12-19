@@ -38,7 +38,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ml:Butane:cellGas"
+        "id:8": "ml:Butane:cell"
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
@@ -80,7 +80,7 @@
           "Count:3": 16,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:Biogas:cellGas"
+          "id:8": "ml:Biogas:cell"
         },
         "1:10": {
           "Count:3": 1,
@@ -121,13 +121,13 @@
           "Count:3": 32,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:Propane:cellGas"
+          "id:8": "ml:Propane:cell"
         },
         "1:10": {
           "Count:3": 32,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:Butane:cellGas"
+          "id:8": "ml:Butane:cell"
         }
       },
       "taskID:8": "bq_standard:retrieval"

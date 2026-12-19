@@ -23,7 +23,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ml:Radon:cellGas"
+        "id:8": "ml:Radon:cell"
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
@@ -124,7 +124,7 @@
           "Count:3": 20,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:Air:cellGas"
+          "id:8": "ml:Air:cell"
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"
@@ -142,7 +142,7 @@
           "Count:3": 4,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:Radon:cellGas"
+          "id:8": "ml:Radon:cell"
         }
       },
       "taskID:8": "bq_standard:retrieval"

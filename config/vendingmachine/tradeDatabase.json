@@ -3865,7 +3865,7 @@
 							"Count:3": 16,
 							"Damage:2": 0,
 							"OreDict:8": "",
-							"id:8": "ml:Fluorine:cellGas"
+							"id:8": "ml:Fluorine:cell"
 						}
 					]
 				}
@@ -4821,7 +4821,7 @@
 							"Count:3": 16,
 							"Damage:2": 0,
 							"OreDict:8": "",
-							"id:8": "ml:Methane:cellGas"
+							"id:8": "ml:Methane:cell"
 						}
 					]
 				}
@@ -6100,7 +6100,7 @@
 							"Count:3": 16,
 							"Damage:2": 0,
 							"OreDict:8": "",
-							"id:8": "ml:Hydrogen:cellGas"
+							"id:8": "ml:Hydrogen:cell"
 						}
 					]
 				}
@@ -6502,7 +6502,7 @@
 							"Count:3": 16,
 							"Damage:2": 0,
 							"OreDict:8": "",
-							"id:8": "ml:Nitrogen:cellGas"
+							"id:8": "ml:Nitrogen:cell"
 						}
 					]
 				}
@@ -6559,7 +6559,7 @@
 							"Count:3": 16,
 							"Damage:2": 0,
 							"OreDict:8": "",
-							"id:8": "ml:Oxygen:cellGas"
+							"id:8": "ml:Oxygen:cell"
 						}
 					]
 				}
@@ -8189,7 +8189,7 @@
 							"Count:3": 16,
 							"Damage:2": 0,
 							"OreDict:8": "",
-							"id:8": "ml:Chlorine:cellGas"
+							"id:8": "ml:Chlorine:cell"
 						}
 					]
 				}

@@ -23,7 +23,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ml:Nitrogen:cellGas"
+        "id:8": "ml:Nitrogen:cell"
       },
       "isGlobal:1": 0,
       "isMain:1": 1,
@@ -68,7 +68,7 @@
           "Count:3": 8,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:Air:cellGas"
+          "id:8": "ml:Air:cell"
         }
       }
     },
@@ -100,7 +100,7 @@
           "Count:3": 10,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:Nitrogen:cellGas"
+          "id:8": "ml:Nitrogen:cell"
         }
       },
       "taskID:8": "bq_standard:retrieval"
