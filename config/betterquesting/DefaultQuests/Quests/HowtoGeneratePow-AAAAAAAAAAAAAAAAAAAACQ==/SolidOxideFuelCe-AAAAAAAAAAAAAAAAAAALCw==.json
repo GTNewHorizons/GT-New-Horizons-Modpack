@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It uses Gas fuels to produce power and Steam at the same time, while also generating 0 pollution. If the other generators were being problematic, this is the best solution.\n\nIt produces §a4 HV amps per tick§r at a nice fuel efficiency, while consuming 100 L of Oxygen per second. It will heat up over time until it reaches 100% efficiency, at which point it starts outputting Steam as well. You can then use Steam Turbines, singleblocks or multiblocks, to generate even more power.\n\nWith these two things combined, it\u0027s more powerful than the Large Gas Turbine that you can build at the start. Only when you unlock better materials for that, will it generate more power than the SOFC Mk I.",
+      "desc:8": "It uses Gas fuels to produce power and Steam at the same time, while also generating 0 pollution. If the other generators were being problematic, this is the best solution.\n\nIt produces §a4 HV amps per tick§r at a 100% fuel efficiency, while consuming 100 L of Oxygen per second. It will heat up over time and produces more steam and power till it is at 100% Efficiency. You can use Steam Turbines, singleblocks or multiblocks, to generate even more power.\n\nWith these two things combined, it\u0027s more powerful than the Large Gas Turbine that you can build at the start. Only when you unlock better materials for that, will it generate more power than the SOFC Mk I.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -117,12 +117,18 @@
           "id:8": "gregtech:gt.blockglass1"
         },
         "2:10": {
-          "Count:3": 29,
+          "Count:3": 12,
           "Damage:2": 1,
           "OreDict:8": "",
           "id:8": "gregtech:gt.blockcasings4"
         },
         "3:10": {
+          "Count:3": 18,
+          "Damage:2": 306,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.sheetmetal"
+        },
+        "4:10": {
           "Count:3": 1,
           "Damage:2": 90,
           "OreDict:8": "",
@@ -142,7 +148,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 13101,
+          "Damage:2": 13107,
           "OreDict:8": "",
           "id:8": "gregtech:gt.blockmachines"
         }
