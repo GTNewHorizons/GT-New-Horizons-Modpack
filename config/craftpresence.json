@@ -302,7 +302,7 @@
       "partyPrivacy": 1,
       "details": "{menu.message}{dimension.message}",
       "detailsUrl": "",
-      "gameState": "{server.message} {custom.pack}",
+      "gameState": "{betterquesting.progress != '' ? '📖 ' + betterquesting.progress : getOrDefault(server.message) + ' ' + getOrDefault(custom.pack)}",
       "gameStateUrl": "",
       "appName": "",
       "largeImageKey": "{menu.icon}{dimension.icon}",
