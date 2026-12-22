@@ -152,7 +152,7 @@
           "Count:3": 40,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:Titaniumonabariumdecacoppereikosaoxid:dust"
+          "id:8": "ml:SuperconductorHVBase:dust"
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"
@@ -170,7 +170,7 @@
           "Count:3": 24,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:Titaniumonabariumdecacoppereikosaoxid:ingot"
+          "id:8": "ml:SuperconductorHVBase:ingot"
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"
@@ -188,7 +188,7 @@
           "Count:3": 48,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:Titaniumonabariumdecacoppereikosaoxid:wireGt01"
+          "id:8": "ml:SuperconductorHVBase:wireGt01"
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"
@@ -206,7 +206,7 @@
           "Count:3": 48,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:Titaniumonabariumdecacoppereikosaoxid:wireGt01"
+          "id:8": "ml:SuperconductorHVBase:wireGt01"
         },
         "1:10": {
           "Count:3": 32,

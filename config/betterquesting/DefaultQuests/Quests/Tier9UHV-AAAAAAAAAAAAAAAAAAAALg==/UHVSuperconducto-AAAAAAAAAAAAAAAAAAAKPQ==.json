@@ -23,7 +23,7 @@
         "Count:3": 64,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ml:Superconductor:wireGt01"
+        "id:8": "ml:SuperconductorUHV:wireGt01"
       },
       "isMain:1": 1,
       "isSilent:1": 0,
@@ -71,7 +71,7 @@
           "Count:3": 24,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ml:Superconductor:wireGt01"
+          "id:8": "ml:SuperconductorUHV:wireGt01"
         }
       },
       "taskID:8": "bq_standard:retrieval"
