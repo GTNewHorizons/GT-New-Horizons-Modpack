@@ -42,7 +42,7 @@
         <PotionEffect PotionID="19" TickDuration="600" Level="1"/>
         <PotionEffect PotionID="17" TickDuration="600" Level="1"/>
     </Item>
-    <Fluid FluidName="pollution" ExactNameMatch="true" OnContactCheck="true" InventoryCheck="true">
+    <Fluid FluidName="fluidgt.pollution" ExactNameMatch="true" OnContactCheck="true" InventoryCheck="true">
         <PotionEffect PotionID="18" TickDuration="600" Level="1"/>
         <PotionEffect PotionID="9" TickDuration="600" Level="1"/>
         <PotionEffect PotionID="19" TickDuration="600" Level="1"/>
