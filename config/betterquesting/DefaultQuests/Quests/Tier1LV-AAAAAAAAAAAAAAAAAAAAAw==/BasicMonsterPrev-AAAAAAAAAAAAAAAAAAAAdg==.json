@@ -22,13 +22,13 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Monsters spawning in or near your base can be annoying. Especially if you happen to get infernal creepers. Luckily, there\u0027s a good way to prevent them from spawning at all.",
+      "desc:8": "Monsters spawning in or near your base can be annoying. Especially if you happen to get infernal creepers. Luckily, there\u0027s a good way to prevent them from spawning at all.\n\nAdditionally, it comes with several decorative variants.",
       "globalShare:1": 1,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:chandelier"
+        "id:8": "utilitiesinexcess:chandelier"
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
@@ -105,7 +105,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:chandelier"
+          "id:8": "utilitiesinexcess:chandelier"
         }
       },
       "taskID:8": "bq_standard:retrieval"

@@ -31,7 +31,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:spike_base_diamond"
+        "id:8": "utilitiesinexcess:diamond_spike"
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
@@ -199,7 +199,7 @@
           "Count:3": 2,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:spike_base_diamond"
+          "id:8": "utilitiesinexcess:diamond_spike"
         }
       },
       "taskID:8": "bq_standard:retrieval"

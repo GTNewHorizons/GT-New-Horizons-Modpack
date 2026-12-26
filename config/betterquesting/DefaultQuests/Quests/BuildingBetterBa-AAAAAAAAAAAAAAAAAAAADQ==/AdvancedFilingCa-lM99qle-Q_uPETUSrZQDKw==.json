@@ -27,7 +27,7 @@
         "Count:3": 1,
         "Damage:2": 1,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:filing"
+        "id:8": "utilitiesinexcess:filing_cabinet"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
@@ -67,13 +67,13 @@
           "Count:3": 1,
           "Damage:2": 1,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:filing"
+          "id:8": "utilitiesinexcess:filing_cabinet"
         },
         "1:10": {
           "Count:3": 8,
-          "Damage:2": 8,
+          "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:decorativeBlock1"
+          "id:8": "utilitiesinexcess:magic_wood"
         },
         "2:10": {
           "Count:3": 1,
@@ -128,7 +128,7 @@
           "Count:3": 1,
           "Damage:2": 1,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:filing"
+          "id:8": "utilitiesinexcess:filing_cabinet"
         }
       },
       "taskID:8": "bq_standard:retrieval"

@@ -152,10 +152,10 @@
           "id:8": "CarpentersBlocks:blockCarpentersBlock"
         },
         "2:10": {
-          "Count:3": 2,
-          "Damage:2": 3,
+          "Count:3": 1,
+          "Damage:2": 0,
           "OreDict:8": "cobblestone",
-          "id:8": "ExtraUtilities:color_stonebrick"
+          "id:8": "minecraft:mossy_cobblestone"
         },
         "3:10": {
           "Count:3": 1,
