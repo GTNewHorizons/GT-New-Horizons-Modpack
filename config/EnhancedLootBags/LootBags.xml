@@ -109,6 +109,16 @@
         <Loot Identifier="e8869ecc-7c0d-4a7f-8dee-b85acb3616cd" ItemName="harvestcraft:pbandjItem" Amount="2" NBTTag="" Chance="85" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
         <Loot Identifier="6877f492-f8dd-435a-ac78-6c8b45bb6121" ItemName="minecraft:skull:2" Amount="1" NBTTag="" Chance="66" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
         <Loot Identifier="3c6d8ee7-4089-421d-b729-673ea42ffbd2" ItemName="minecraft:skull:4" Amount="1" NBTTag="" Chance="66" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
+        <Loot Identifier="96529778-82da-4700-bb6b-12710ae0e558" ItemName="etfuturum:pigstep_record" Amount="1" NBTTag="" Chance="4" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
+        <Loot Identifier="bc8a9b17-6fd4-4915-a0c3-e42784788b82" ItemName="etfuturum:otherside_record" Amount="1" NBTTag="" Chance="4" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
+        <Loot Identifier="c76415ab-af09-46da-9acb-892e7b8f2f88" ItemName="etfuturum:precipice_record" Amount="1" NBTTag="" Chance="4" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
+        <Loot Identifier="cf76690f-3a0b-4d05-bd71-504a7df6f8db" ItemName="etfuturum:creator_record" Amount="1" NBTTag="" Chance="4" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
+        <Loot Identifier="190eb96b-3b88-46de-b7b3-e74e55b55ee7" ItemName="etfuturum:creator_music_box_record" Amount="1" NBTTag="" Chance="4" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
+        <Loot Identifier="b8b59513-dac0-4ec2-a273-714f3651d239" ItemName="etfuturum:tears_record" Amount="1" NBTTag="" Chance="4" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
+        <Loot Identifier="40af8d61-d9e4-45af-852e-b23c1cc575bd" ItemName="etfuturum:lava_chicken_record" Amount="1" NBTTag="" Chance="4" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
+        <Loot Identifier="426fe2f4-1a69-42eb-8e86-57fa10b978f4" ItemName="etfuturum:five_record" Amount="1" NBTTag="" Chance="4" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
+        <Loot Identifier="228690bf-d0ab-49df-a9ea-5caf7bc05b93" ItemName="etfuturum:bounce_record" Amount="1" NBTTag="" Chance="4" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
+        <Loot Identifier="6071b9be-fb4b-4309-b32c-845fe8926618" ItemName="etfuturum:flurry_record" Amount="1" NBTTag="" Chance="4" ItemGroup="" LimitedDropCount="0" RandomAmount="false"/>
     </LootGroup>
     <LootGroup GroupMetaID="1" GroupName="dreamcraft.lootbag.group.basic_stone_age" Rarity="0" MinItems="1" MaxItems="2" CombineTrashGroup="true" TrashGroup="0" LootbagIcon="enhancedlootbags:stone_age">
         <Loot Identifier="27dd855c-7e1f-499e-84a4-93e1845baf83" ItemName="minecraft:potato" Amount="8" NBTTag="" Chance="80" LimitedDropCount="0" RandomAmount="true"/>
