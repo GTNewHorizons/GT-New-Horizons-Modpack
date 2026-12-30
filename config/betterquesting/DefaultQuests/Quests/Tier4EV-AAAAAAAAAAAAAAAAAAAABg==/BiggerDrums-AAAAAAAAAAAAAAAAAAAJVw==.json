@@ -21,9 +21,9 @@
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 1,
+        "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:drum"
+        "id:8": "utilitiesinexcess:bedrockium_drum"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
@@ -67,7 +67,7 @@
           "Count:3": 3,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:bedrockiumIngot"
+          "id:8": "utilitiesinexcess:bedrockium_ingot"
         }
       }
     }
@@ -84,9 +84,9 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 1,
+          "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:drum"
+          "id:8": "utilitiesinexcess:bedrockium_drum"
         }
       },
       "taskID:8": "bq_standard:retrieval"

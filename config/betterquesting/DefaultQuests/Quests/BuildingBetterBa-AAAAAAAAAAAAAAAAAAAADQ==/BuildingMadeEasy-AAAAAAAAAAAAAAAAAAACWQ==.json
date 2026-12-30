@@ -21,13 +21,13 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Placing blocks by hand can be tedious. Wouldn\u0027t it be nice to be able to place blocks like \"Another 9 here\"? Well, good news. Get yourself some of the various building blocks, and I shall reward you with something nice.\n\nYou could also just craft it (or the better one) with unstable ingots yourself, too.\n\nYou can upgrade to the various other BBWs too.",
+      "desc:8": "Placing blocks by hand can be tedious. Wouldn\u0027t it be nice to be able to place blocks like \"Another 9 here\"? Well, good news. Get yourself some of the various building blocks, and I shall reward you with something nice.\n\nYou could also just craft it (or the better one) with inverted ingots yourself, too.\n\nYou can upgrade to the various other BBWs too.",
       "globalShare:1": 1,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:builderswand"
+        "id:8": "utilitiesinexcess:builders_wand"
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
@@ -72,7 +72,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:builderswand"
+          "id:8": "utilitiesinexcess:builders_wand"
         }
       }
     }

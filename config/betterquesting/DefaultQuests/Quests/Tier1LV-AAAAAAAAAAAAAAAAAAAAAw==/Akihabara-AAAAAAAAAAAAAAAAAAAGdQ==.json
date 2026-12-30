@@ -23,7 +23,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:trading_post"
+        "id:8": "utilitiesinexcess:trading_post"
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
@@ -166,7 +166,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:trading_post"
+          "id:8": "utilitiesinexcess:trading_post"
         }
       },
       "taskID:8": "bq_standard:retrieval"
