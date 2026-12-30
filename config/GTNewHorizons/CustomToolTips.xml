@@ -5,9 +5,8 @@
 	<ToolTip ItemName="EnderIO:blockFusedQuartz" ToolTip="customtooltip.blast_resistance_warning" FormatArgs="20" NBT=""/>
 	<ToolTip ItemName="EnderIO:blockTravelAnchor" ToolTip="customtooltip.cooldown_seconds" FormatArgs="2" NBT=""/>
 	<ToolTip ItemName="EnderIO:blockCapBank" ToolTip="customtooltip.infinite_energy" NBT="{type:&quot;CREATIVE&quot;,storedEnergyRF:2500000}"/>
-	<ToolTip ItemName="ExtraUtilities:endConstructor" ToolTip="customtooltip.expensive_device" NBT=""/>
-	<ToolTip ItemName="ExtraUtilities:dark_portal" ToolTip="customtooltip.riches_imagination" NBT=""/>
-	<ToolTip ItemName="ExtraUtilities:enderCollector" ToolTip="customtooltip.ender_collector_warning" NBT=""/>
+	<ToolTip ItemName="utilitiesinexcess:ender_locus" ToolTip="customtooltip.expensive_device" NBT=""/>
+	<ToolTip ItemName="utilitiesinexcess:underworld_portal" ToolTip="customtooltip.riches_imagination" NBT=""/>
 	<ToolTip ItemName="GalaxySpace:item.JetPack" ToolTip="customtooltip.disabled_item" NBT=""/>
 	<ToolTip ItemName="GalaxySpace:item.JetPack:100" ToolTip="customtooltip.disabled_item" NBT=""/>
 	<ToolTip ItemName="GregsLighting:ic2ElectricFloodlight" ToolTip="customtooltip.max_voltage_eu" FormatArgs="32" NBT=""/>
