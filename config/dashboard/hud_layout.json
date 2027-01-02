@@ -1,5 +1,75 @@
 {
-  "minecraft:status_effects": {
-    "visible": false
-  }
+	"minecraft:status_effects": {
+		"visible": false
+	},
+	"dashboard:info_text_1": {
+		"moved": true,
+		"anchorX": 0.0,
+		"anchorY": 0.0,
+		"offsetX": 1,
+		"offsetY": 33,
+		"sizeStep": -1,
+		"infoText": {
+			"name": "Info Text - Top Left",
+			"alignment": "LEFT",
+			"lines": [
+				"{icon:ping} {gold}{username} {white}FPS: {if fps >= 60}{green}{else_if fps >= 45}{yellow}{else_if fps >= 30}{gold}{else_if fps >= 15}{red}{else_if fps >= 0}{dark_red}{end_if}{fps}",
+				"{icon:minecraft:clock} Minecraft Year {dark_aqua}{round((day - (day % 365)) / 365) + 1} {white}Day {dark_aqua}{day % 365}{white} Time: {gold}{time_24} {if is_day}{yellow}(day){else}{gray}(night){end_if}",
+				"{icon:HardcoreEnderExpansion:temple_end_portal} Dimension: {gold}{dimension} ({dimension_id}) {white}Chunks Loaded: {gold}{loaded_chunks}",
+				"{icon:minecraft:sapling:4} Biome: {dark_aqua}{biome} {gold}{temperature * 100|round}{white}°F {gold}{((temperature * 100) - 32) / 1.8|round}{white}°C {gold}{(((temperature * 100) - 32) / 1.8) + 273.15|round}{white}K {gold}{rainfall * 100}{white}% Humidity",
+				"{icon:minecraft:skull:4} Entities: {gold}{entities_rendered} {white}Rendered / {gold}{entities} {white}Loaded  ",
+				"{icon:minecraft:compass:0} Chunk X: {gold}{chunk_x} {white}Z: {gold}{chunk_z} {white}Off: {gold}{in_chunk_x} {white}: {gold}{in_chunk_z} {white}Y: {gold}{y} {white}Facing {gold}{fine_facing_name}",
+				"{icon:minecraft:torch} Light: Real {if head_total_light > 7.5}{yellow}{else}{red}{end_if}{head_total_light}{white}, Sky {if head_sun_light > 7.5}{yellow}{else}{red}{end_if}{head_sun_light}{white}, Block {if head_light > 7.5}{yellow}{else}{red}{end_if}{head_light}{white} (Feet: rl{if total_light > 7.5}{yellow}{else}{red}{end_if}{total_light}{white}, sl{if sun_light > 7.5}{yellow}{else}{red}{end_if}{sun_light}{white}, bl{if light > 7.5}{yellow}{else}{red}{end_if}{light}{white})",
+				"{icon:witchery:mooncharm} Moon phase: {if (day % 8) == 0}{gold}Full moon (D){else_if (day % 8) == 1}{yellow}Waning gibbous {gold}(D){else_if (day % 8) == 2}{gray}Last quarter {gold}(D){else_if (day % 8) == 3}{dark_gray}Waning crescent {gold}(D){else_if (day % 8) == 4}{black}New moon {black}(N){else_if (day % 8) == 5}{dark_gray}Waxing crescent {black}(N){else_if (day % 8) == 6}{gray}First quarter {black}(N){else_if (day % 8) == 7}{yellow}Waxing gibbous {black}(N){end_if}",
+				"{if (not (next_rain == \"?\")) and (not (next_rain == \"none\"))}{if (raining == true) or (snowing == true)}{if ((temperature * 100) > 15) or ((temperature * 100) == 15)}{if thundering == false}{icon:texture:thaumcraft:textures/aspects/aqua.png} It is {dark_aqua}Raining{reset} for another {dark_green}{next_rain}{reset}.{end_if}{else}{if thundering == true}{icon:texture:thaumcraft:textures/aspects/aqua.png} It is {dark_aqua}Raining{reset} and {gold}Thundering{reset} for another {dark_green}{next_rain}{reset}. {icon:texture:thaumcraft:textures/aspects/tempestas.png}{end_if}{end_if}{end_if}{end_if}{if next_rain == \"?\"}{if (raining == true) or (snowing == true)}{if ((temperature * 100) > 15) or ((temperature * 100) == 15)}{if thundering == false}{icon:texture:thaumcraft:textures/aspects/aqua.png} It is {dark_aqua}Raining{reset}.{end_if}{else}{if thundering == true}{icon:texture:thaumcraft:textures/aspects/aqua.png} It is {dark_aqua}Raining{reset} and {gold}Thundering{reset}. {icon:texture:thaumcraft:textures/aspects/tempestas.png}{end_if}{end_if}{end_if}{end_if}{if (not (next_rain == \"?\")) and (not (next_rain == \"none\"))}{if (raining == true) or (snowing == true)}{if (temperature * 100) < 15}{if thundering == false}{icon:texture:thaumcraft:textures/aspects/gelum.png} It is {dark_aqua}Snowing{reset} for another {dark_green}{next_rain}{reset}.{end_if}{else}{if thundering == true}{icon:texture:thaumcraft:textures/aspects/gelum.png} It is {dark_aqua}Snowing{reset} and {gold}Thundering{reset} for another {dark_green}{next_rain}{reset}. {icon:texture:thaumcraft:textures/aspects/tempestas.png}{end_if}{end_if}{end_if}{end_if}{if next_rain == \"?\"}{if (raining == true) or (snowing == true)}{if (temperature * 100) < 15}{if thundering == false}{icon:texture:thaumcraft:textures/aspects/gelum.png} It is {dark_aqua}Snowing{reset}.{end_if}{else}{if thundering == true}{icon:texture:thaumcraft:textures/aspects/gelum.png} It is {dark_aqua}Snowing{reset} and {gold}Thundering{reset}. {icon:texture:thaumcraft:textures/aspects/tempestas.png}{end_if}{end_if}{end_if}{end_if}{if (rainfall > 0) == false}{icon:texture:thaumcraft:textures/aspects/aer.png} This {dark_green}biome{reset} does not have {aqua}precipitation{reset}.{end_if}{if not (next_rain == \"?\")}{if (raining == false) and (snowing == false) and (thundering == false) and (not (next_rain == \"none\")) and ((rainfall > 0) == true)}{icon:texture:thaumcraft:textures/aspects/tempestas.png} {dark_green}{next_rain}{reset} until the next {aqua}storm{reset}.{end_if}{end_if}{if next_rain == \"none\"}{if (raining == false) and (snowing == false) and (thundering == false) and ((rainfall > 0) == true)}{icon:texture:thaumcraft:textures/aspects/tempestas.png} Weather is disabled.{end_if}{end_if}{if next_rain == \"?\"}{if (raining == false) and (snowing == false) and (thundering == false) and ((rainfall > 0) == true)}{icon:texture:thaumcraft:textures/aspects/tempestas.png} There is currently no {aqua}precipitation{reset}.{end_if}{end_if}",
+				"{black}",
+				"{if (slime_chunk or biome_id == 6) == true}{icon:texture:textures/items/slimeball.png} This is a {dark_green}slime chunk{white}.{end_if}",
+				"{if gregtech:new_ore_gen == true}{if (((chunk_x % 3) == -2) or ((chunk_x % 3) == 1)) and (((chunk_z % 3) == -2) or ((chunk_z % 3) == 1))}{icon:texture:textures/items/diamond_pickaxe.png} This is an {dark_green}{underline}ore{white} chunk.{end_if}{end_if}{if gregtech:new_ore_gen == false}{if (((chunk_x % 3) == -1) or ((chunk_x % 3) == 1)) and (((chunk_z % 3) == -1) or ((chunk_z % 3) == 1))}{icon:texture:textures/items/diamond_pickaxe.png} This is an {dark_green}{underline}ore{white} chunk.{end_if}{end_if}",
+				"{if (in_chunk_x == 7) and (in_chunk_z == 7)}{icon:texture:tinker:textures/items/parts/obsidian_toughbind.png} You are at the {dark_red}center {white}of the chunk.{end_if}",
+				"{black}"
+			]
+		}
+	},
+	"dashboard:info_text_2": {
+		"moved": true,
+		"anchorX": 0.0,
+		"anchorY": 0.5,
+		"offsetX": 1,
+		"offsetY": 16,
+		"sizeStep": -1,
+		"infoText": {
+			"name": "Info Text - Middle Left",
+			"alignment": "LEFT",
+			"lines": [
+				"{icon:held} {if (held_durability / held_max_durability * 100) >= 50}{yellow}{else_if (held_durability / held_max_durability * 100) >= 20}{gold}{else_if (held_durability / held_max_durability * 100) >= 10}{red}{else_if (held_durability / held_max_durability * 100) >= 0}{dark_red}{end_if}{if held_durability > 0.5}{held_durability} {white}/ {yellow}{held_max_durability}{else}{held_name}{end_if}",
+				"{icon:helmet} {if (helmet_durability / helmet_max_durability * 100) >= 50}{yellow}{else_if (helmet_durability / helmet_max_durability * 100) >= 20}{gold}{else_if (helmet_durability / helmet_max_durability * 100) >= 10}{red}{else}{dark_red}{end_if}{if helmet_durability > 0.5}{helmet_durability} {white}/ {yellow}{helmet_max_durability}{else}{end_if} ",
+				"{icon:chestplate} {if (chestplate_durability / chestplate_max_durability * 100) >= 50}{yellow}{else_if (chestplate_durability / chestplate_max_durability * 100) >= 20}{gold}{else_if (chestplate_durability / chestplate_max_durability * 100) >= 10}{red}{else}{dark_red}{end_if}{if chestplate_durability > 0.5}{chestplate_durability} {white}/ {yellow}{chestplate_max_durability}{else}{end_if} ",
+				"{icon:leggings} {if (leggings_durability / leggings_max_durability * 100) >= 50}{yellow}{else_if (leggings_durability / leggings_max_durability * 100) >= 20}{gold}{else_if (leggings_durability / leggings_max_durability * 100) >= 10}{red}{else}{dark_red}{end_if}{if leggings_durability > 0.5}{leggings_durability} {white}/ {yellow}{leggings_max_durability}{else}{end_if}",
+				"{icon:boots} {if (boots_durability / boots_max_durability * 100) >= 50}{yellow}{else_if (boots_durability / boots_max_durability * 100) >= 20}{gold}{else_if (boots_durability / boots_max_durability * 100) >= 10}{red}{else}{dark_red}{end_if}{if boots_durability > 0.5}{boots_durability} {white}/ {yellow}{boots_max_durability}{else}{end_if}"
+			]
+		}
+	},
+	"dashboard:info_text_3": {
+		"moved": true,
+		"anchorX": 1.0,
+		"anchorY": 1.0,
+		"offsetX": -1,
+		"offsetY": -2,
+		"sizeStep": -1,
+		"infoText": {
+			"name": "Info Text - Bottom Right",
+			"alignment": "RIGHT",
+			"lines": [
+				"{if (effect_9_time * 20) > 0.5}{effect_9_time|time} {icon:effect_9}{else}{end_if}",
+				"{if (effect_8_time * 20) > 0.5}{effect_8_time|time} {icon:effect_8}{else}{end_if}",
+				"{if (effect_7_time * 20) > 0.5}{effect_7_time|time} {icon:effect_7}{else}{end_if}",
+				"{if (effect_6_time * 20) > 0.5}{effect_6_time|time} {icon:effect_6}{else}{end_if}",
+				"{if (effect_5_time * 20) > 0.5}{effect_5_time|time} {icon:effect_5}{else}{end_if}",
+				"{if (effect_4_time * 20) > 0.5}{effect_4_time|time} {icon:effect_4}{else}{end_if}",
+				"{if (effect_3_time * 20) > 0.5}{effect_3_time|time} {icon:effect_3}{else}{end_if}",
+				"{if (effect_2_time * 20) > 0.5}{effect_2_time|time} {icon:effect_2}{else}{end_if}",
+				"{if (effect_1_time * 20) > 0.5}{effect_1_time|time} {icon:effect_1}{else}{end_if}"
+			]
+		}
+	}
 }
