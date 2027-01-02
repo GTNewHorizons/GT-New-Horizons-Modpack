@@ -23,7 +23,7 @@
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:watering_can"
+        "id:8": "utilitiesinexcess:watering_can_basic"
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
@@ -129,9 +129,9 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 1,
+          "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:watering_can"
+          "id:8": "utilitiesinexcess:watering_can_basic"
         }
       },
       "taskID:8": "bq_standard:crafting"

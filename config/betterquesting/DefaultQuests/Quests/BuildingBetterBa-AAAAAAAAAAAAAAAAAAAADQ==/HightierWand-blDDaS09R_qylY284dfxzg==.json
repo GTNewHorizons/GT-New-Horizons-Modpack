@@ -68,12 +68,9 @@
       "rewards:9": {
         "0:10": {
           "Count:3": 32,
-          "Damage:2": 0,
+          "Damage:2": 1,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:unstableingot",
-          "tag:10": {
-            "stable:1": 1
-          }
+          "id:8": "utilitiesinexcess:inverted_ingot"
         },
         "1:10": {
           "Count:3": 1,

@@ -23,7 +23,7 @@
         "Count:3": 1,
         "Damage:2": 2,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:nodeUpgrade"
+        "id:8": "utilitiesinexcess:transfer_upgrade"
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
@@ -100,7 +100,7 @@
           "Count:3": 1,
           "Damage:2": 2,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:nodeUpgrade"
+          "id:8": "utilitiesinexcess:transfer_upgrade"
         },
         "1:10": {
           "Count:3": 9,

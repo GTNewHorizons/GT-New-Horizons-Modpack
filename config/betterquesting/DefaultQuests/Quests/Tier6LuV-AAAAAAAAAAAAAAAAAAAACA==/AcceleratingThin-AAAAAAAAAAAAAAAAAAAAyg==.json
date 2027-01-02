@@ -17,13 +17,13 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "If an ender quarry won\u0027t satisfy your needs for MOOORE. A speed upgrade is required.",
+      "desc:8": "If a void quarry won\u0027t satisfy your needs for MOOORE. A speed upgrade is required.",
       "globalShare:1": 1,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 6,
+        "Damage:2": 3,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:enderQuarryUpgrade"
+        "id:8": "utilitiesinexcess:void_quarry_upgrade"
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
@@ -104,9 +104,9 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 6,
+          "Damage:2": 3,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:enderQuarryUpgrade"
+          "id:8": "utilitiesinexcess:void_quarry_upgrade"
         }
       },
       "taskID:8": "bq_standard:retrieval"

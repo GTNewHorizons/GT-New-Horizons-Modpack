@@ -17,22 +17,22 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Find a sigil in a chest? Get one from the Wither? You\u0027ve heard about a ritual to activate it.\n\nYou need an enchantment table, 8 redstone dust, a weapon, and an animal you want to sacrifice. Catching and holding it with a Golden Lasso would be the easiest way. Check in LV for the Golden Lasso quest if you haven\u0027t completed it yet.\n\nPlace your enchantment table on a grass field and surround it with redstone dust. At midnight, place the animal on or near the table and kill it. You can check with the sigil if it\u0027s time yet by right-clicking it on the enchantment table. Of course you also need to have your sigil on you.\n\nBeware! Your actions will have consequences.",
+      "desc:8": "Find a sigil in a chest? Get one from the Wither? You\u0027ve heard about a ritual to activate it.\n\nYou need an enchantment table, 8 redstone dust, a weapon, and an animal you want to sacrifice. Catching and holding it with a Mob Jar would be the easiest way. Check in LV for the Mob Jar quest if you haven\u0027t completed it yet.\n\nPlace your enchantment table on a grass field and surround it with redstone dust. At midnight, place the animal on or near the table and kill it. You can check with the sigil if it\u0027s time yet by right-clicking it on the enchantment table. Of course you also need to have your sigil on you.\n\nBeware! Your actions will have consequences.",
       "globalShare:1": 1,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "ExtraUtilities:divisionSigil",
+        "id:8": "utilitiesinexcess:inversion_sigil_active",
         "tag:10": {
-          "damage:4": 256
+          "RemainingUses:3": 256
         }
       },
       "isGlobal:1": 0,
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "Division Sigil",
+      "name:8": "Inversion Sigil",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -75,9 +75,9 @@
         },
         "1:10": {
           "Count:3": 1,
-          "Damage:2": 1,
+          "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:unstableingot"
+          "id:8": "utilitiesinexcess:inverted_nugget"
         },
         "2:10": {
           "Count:3": 1,
@@ -127,7 +127,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:divisionSigil"
+          "id:8": "utilitiesinexcess:inversion_sigil_inactive"
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"
@@ -157,7 +157,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:golden_lasso"
+          "id:8": "utilitiesinexcess:mob_jar"
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"
@@ -175,9 +175,9 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:divisionSigil",
+          "id:8": "utilitiesinexcess:inversion_sigil_active",
           "tag:10": {
-            "damage:3": 256
+            "RemainingUses:3": 256
           }
         }
       },

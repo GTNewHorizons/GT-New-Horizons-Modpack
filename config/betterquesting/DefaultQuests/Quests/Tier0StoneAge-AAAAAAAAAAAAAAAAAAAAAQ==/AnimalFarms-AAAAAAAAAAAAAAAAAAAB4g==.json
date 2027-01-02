@@ -72,7 +72,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "ExtraUtilities:shears"
+          "id:8": "utilitiesinexcess:recall_shears"
         },
         "1:10": {
           "Count:3": 1,
@@ -81,33 +81,30 @@
           "id:8": "TConstruct:mattock",
           "tag:10": {
             "InfiTool:10": {
-              "Accessory:4": 314,
-              "Attack:4": 6,
-              "BaseAttack:4": 6,
-              "BaseDurability:4": 67,
-              "BonusDurability:4": 0,
-              "Broken:4": 0,
-              "Built:4": 1,
-              "Damage:4": 0,
-              "Handle:4": 314,
-              "HarvestLevel:4": 6,
-              "HarvestLevel2:4": 6,
-              "Head:4": 314,
-              "MiningSpeed:4": 700,
-              "MiningSpeed2:4": 700,
-              "ModDurability:6": 0.0,
-              "Modifiers:4": 0,
-              "RenderAccessory:4": 314,
-              "RenderHandle:4": 314,
-              "RenderHead:4": 314,
-              "Shoddy:6": 0.0,
+              "Accessory:3": 314,
+              "Attack:3": 6,
+              "BaseAttack:3": 6,
+              "BaseDurability:3": 67,
+              "BonusDurability:3": 0,
+              "Broken:1": 0,
+              "Built:1": 1,
+              "Damage:3": 0,
+              "Handle:3": 314,
+              "HarvestLevel:3": 6,
+              "HarvestLevel2:3": 6,
+              "Head:3": 314,
+              "MiningSpeed:3": 700,
+              "MiningSpeed2:3": 700,
+              "ModDurability:5": 0.0,
+              "Modifiers:3": 0,
+              "RenderAccessory:3": 314,
+              "RenderHandle:3": 314,
+              "RenderHead:3": 314,
+              "Shoddy:5": 0.0,
               "ToolEXP:4": 0,
-              "ToolLevel:4": 1,
-              "TotalDurability:4": 67,
-              "Unbreaking:4": 10
-            },
-            "display:10": {
-              "Name:8": "Unstable Induced Mattock"
+              "ToolLevel:3": 1,
+              "TotalDurability:3": 67,
+              "Unbreaking:3": 10
             }
           }
         },
