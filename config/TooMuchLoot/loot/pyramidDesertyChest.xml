@@ -61,7 +61,7 @@
 	<loot item="Thaumcraft:blockCustomPlant" damage="3" weight="4" count_min="1" count_max="3"/>
     <loot item="Automagy:baubleEnderDisjunction" damage="1" weight="1" count_min="1" count_max="1"/>
     <loot item="Automagy:phialExtra" damage="0" weight="3" count_min="1" count_max="3"/>
-    <loot item="ExtraUtilities:divisionSigil" damage="0" weight="5" count_min="1" count_max="1"/>
+    <loot item="utilitiesinexcess:inversion_sigil_inactive" damage="0" weight="5" count_min="1" count_max="1"/>
     <loot item="Avaritia:Ultimate_Stew" damage="0" weight="5" count_min="1" count_max="2"/>
     <loot item="Avaritia:Cosmic_Meatballs" damage="0" weight="5" count_min="1" count_max="2"/>
     <loot item="harvestcraft:spagettiandmeatballsItem" damage="0" weight="5" count_min="1" count_max="4"/>
